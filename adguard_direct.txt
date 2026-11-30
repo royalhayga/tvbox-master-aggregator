@@ -1195,7 +1195,6 @@
 @@||live77cdn2.antenaplay.ro^
 @@||liveingesta318.cdnmedia.tv^
 @@||livelegitpro.in^
-@@||liveout.btzx.com.cn^
 @@||liveplus.lzr.com.cn^
 @@||livestream-bt.nmtv.cn^
 @@||livestream.a3sv.ro^
@@ -1918,10 +1917,12 @@
 @@||video.adminqt.cn^
 @@||video.ainunu.com^
 @@||video.detik.com^
+@@||video.epaper.pybtv.cn^
 @@||video.primexsports.com^
 @@||video01.brascast.com^
 @@||video01.logicahost.com.br^
 @@||video09.logicahost.com.br^
+@@||video11.videa.hu^
 @@||video2.51daao.com^
 @@||videoserver.tmcreativos.com^
 @@||videozm.whqhyg.com^
