@@ -1,4 +1,4 @@
-# 2026-11-30 11:04:02
+# 2026-12-01 18:37:46
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -1922,6 +1922,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.p
 
 💎XYDJ┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
+
+💎jsdb┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/jsdb.py
 
 💎libvio┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/libvio.py

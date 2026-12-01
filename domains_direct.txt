@@ -85,7 +85,6 @@
 5721004.xyz
 58hu.com
 5bf7b725107e5.streamlock.net
-5ddce30eb4b55.streamlock.net
 5dy6.vip
 5e73cf528f404.streamlock.net
 5f2c1b0d880e5.streamlock.net
@@ -106,7 +105,6 @@
 66686.xyz
 66dpw.vip
 6a7nnf7.com
-6n3yow8pl9ok-hls-live.5centscdn.com
 6vv.app
 70066.cc
 71us.tov7yi5pxg.cc
@@ -310,6 +308,7 @@ assets.rudo.video
 atlassianblog.wpengine.com
 au1080.com
 auete.pro
+auth-user.hbcatv.cn
 av.hellasnet.tv
 av3698.cc
 avgood.com
@@ -332,6 +331,7 @@ bdpsjp.com
 bdys.me
 bdys01.com
 beddysongs.com
+bellnewyork.org
 belwfufv.cc
 bfapi.cyou
 bfvp26.com
@@ -372,6 +372,7 @@ c2v2.com
 c494.com
 c6dd5cc.com
 c8w2ov7u5wg2z1o8p21c.aliyuncs.click
+c98db5952cb54b358365984178fb898a.msvdn.net
 c9z7j.top
 caiji.diyizy.net
 caiji.kczyapi.com
@@ -997,6 +998,7 @@ json.key521.cn
 json.nhusp.cn
 json.xophp.com
 json2.hgyx.vip
+jsrh-dispatcher-vod-jscnshijietv.baron.com.cn
 jszyapi.com
 jubaba.vip
 jucha.com
@@ -1157,7 +1159,6 @@ live.gdtv.ah.cn
 live.i-news.tv
 live.iill.top
 live.ipstream.it
-live.jswk.online
 live.kwikmotion.com
 live.metshop.top
 live.miracleonline.org
@@ -1281,7 +1282,6 @@ maotaizy.cc
 maoyanzy.com
 maozyapi.com
 marcelf.com
-mars.streambridge.cloud
 material.1989.click
 mayi520.org
 mayitube.com
@@ -1397,7 +1397,6 @@ newdomain.com
 newhttestre666.cc
 newjiexi.gotka.top
 newscapital.com
-newsliveindia.com
 newsmaxadria.mts-si.tv
 newsonly.kableone.com
 nfcrz.neocities.org
@@ -1411,7 +1410,6 @@ niuniuzy.info
 niuniuzy.me
 nivod.cc
 nklive.nbs.cn
-nktv.smartstream.video
 nlwkmsv.cc
 nm.xxxc137.top
 nmdvd.com
@@ -1538,7 +1536,6 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
-qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
@@ -1699,6 +1696,7 @@ skr.skr1.cc
 skr2.cc
 skykb.com
 slapibf.com
+slave-jscnshijietv.baron.com.cn
 slink.ltd
 slither.io
 slkanfengjing.site
@@ -2015,7 +2013,6 @@ wolongzy.cc
 wolongzyw.com
 woog.430520.xyz
 woog.nxog.fun
-worker-9dd4.onrender.com
 wp.kayyw.com
 wpcoder.cn
 wsapi.dafenqi.mom
@@ -2360,7 +2357,6 @@ www.qnnull.com
 www.qyzf88.com
 www.rozanaspokesman.in
 www.sasa01.cc
-www.schannels.in
 www.scycjc.com
 www.sczyxxjc.com
 www.sdgggo.com
@@ -2676,7 +2672,6 @@ yzzy.tv
 z.b.bkpcp.top
 za.kuanjv.com
 zb.7778.uk
-zb.gxlbamc.com
 zbds.top
 zby.130519.xyz
 zdmhyg.cn
