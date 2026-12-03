@@ -85,6 +85,7 @@
 5721004.xyz
 58hu.com
 5bf7b725107e5.streamlock.net
+5ddce30eb4b55.streamlock.net
 5dy6.vip
 5e73cf528f404.streamlock.net
 5f2c1b0d880e5.streamlock.net
@@ -461,6 +462,7 @@ cl.yjhan.com
 cloud.odysee.live
 cloudcdnplayer.mslivestream.net
 clun.top
+cmero-ott-live.ssl.cdn.cra.cz
 cms.akanhd.com
 cms.fdue.de
 cmxzettb.com
@@ -556,7 +558,6 @@ dmhyy.com
 dmxq39.com
 dns.watch
 dnvod.org
-dogpan.com
 domain.com
 donmedia.bonus-tv.ru
 dood.la
@@ -680,6 +681,7 @@ fish.y456y.com
 fishapi.wya6.com
 flixflop.com
 flowus.cn
+flv.intechmedia.net
 fm.t4tv.hz.cz
 fmao.shop
 fmao.site
@@ -743,7 +745,6 @@ gimytv.co
 gimytv.com
 git.yylx.win
 gitcafe.net
-gitee.cn
 github.ednovas.xyz
 gitlink.org.cn
 global.apirun.xn--vsqw5hh18a8vw.com
@@ -893,7 +894,6 @@ ijycnd.com
 ik9.cc
 ikanbot.com
 ikisfyigdaisasdad.com
-ikitv.sqn.at
 ikun.tv
 ikunzy.net
 ikunzyapi.com
@@ -917,6 +917,7 @@ iomycdn.com
 ios.hgyx.vip
 iptv.666230.xyz
 iptv.707626.xyz
+iptv.bitred.cl
 iptv.catvod.com
 iptv.cqshushu.com
 iptv.huuc.edu.cn
@@ -1194,8 +1195,10 @@ live3.acangroup.org
 live3vox.antenaplay.ro
 live4.presstv.ir
 live77cdn2.antenaplay.ro
+livea2cnn.digicom.al
 liveingesta318.cdnmedia.tv
 livelegitpro.in
+liveout.btzx.com.cn
 liveplus.lzr.com.cn
 livestream-bt.nmtv.cn
 livestream.a3sv.ro
@@ -1413,7 +1416,6 @@ nklive.nbs.cn
 nlwkmsv.cc
 nm.xxxc137.top
 nmdvd.com
-nmk.ioapk.com
 nmshop.net
 nn.4688888.xyz
 nn.7x9d.cn
@@ -1421,6 +1423,7 @@ nn.ci
 nnxv.cn
 nnyy.la
 nova-traffic-1688.com
+novacasthd.com
 novipnoad.org
 nowhls.wns.live
 npcq.cn
@@ -1536,6 +1539,7 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
+qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
@@ -1561,6 +1565,7 @@ qlys.cc
 qmao.net
 qmbo.cn
 qmplaylet.com
+qn.fqcdn.cn
 qn63.com
 qndjy.com
 qnmp4.com
@@ -1650,7 +1655,6 @@ server.gointernet.gr
 server.playontv.in
 server.thelegitpro.in
 server.zillarbarta.com
-servilive.com
 sevas.1tvcrimea.ru
 sex8zy1.com
 sexnguon.com
@@ -1840,7 +1844,6 @@ tv-trthaber.medya.trt.com.tr
 tv.214521.xyz
 tv.850930.xyz
 tv.999888123.xyz
-tv.a2news.com
 tv.elyssatv.com
 tv.hamdardtv.com
 tv.hyjy666.top
@@ -2036,7 +2039,6 @@ www.03yy.co
 www.0759ks.com
 www.1000007.com
 www.1234y.cc
-www.12377.cn
 www.1920lgzy.top
 www.2xiaopan.top
 www.2xiaozhan.top
@@ -2060,6 +2062,11 @@ www.613mf4k12.top
 www.66ss.org
 www.69mj.com
 www.6vdy.org
+www.75avi.com
+www.75dvd.com
+www.75dyw.com
+www.75film.com
+www.75mkv.com
 www.777111.xyz
 www.77dpw.vip
 www.7itv.com
@@ -2267,6 +2274,7 @@ www.lgyy.vip
 www.libvio.fun
 www.libvio.mov
 www.libvio.pw
+www.libvio.to
 www.livetimes.news
 www.lngwyw.com
 www.lsjys11.com
@@ -2332,8 +2340,8 @@ www.nxgqmy.com
 www.nycvod.com
 www.oichaw.com
 www.omnys.com
-www.openatom.org
 www.pangujiexi.cc
+www.panhuajuan.cc
 www.pg8090.com
 www.pikaso.top
 www.pipiysb.com
@@ -2370,7 +2378,6 @@ www.shhuiru.com
 www.shwopu.com
 www.siren93.com
 www.sitanfu.net
-www.sizhengxt.com
 www.skymp4.com
 www.sohumama.com
 www.sotvla.cc
@@ -2411,6 +2418,7 @@ www.tvyb10.com
 www.viptu.com
 www.vivalivetv.com
 www.voflix.me
+www.voyo.ro
 www.vssdy.com
 www.vv3nwjk.com
 www.wangfei.live
@@ -2621,7 +2629,6 @@ yingzi.ee
 yinsd1.sbs
 yiqiys.com
 yitingshu.com
-yiyongji.page.gd
 yj1211.work
 yjzy.me
 yk.shaozeyy.com
@@ -2634,6 +2641,7 @@ youavhub.com
 youku.xm08.cn
 youliao88.com
 youte.ml
+youtv.live
 yoyo188.dynv6.net
 yparse.com
 ypmnkbb.saejeuj.com
@@ -2658,6 +2666,7 @@ yujn.cn
 yutujx.com
 yutuzy.com
 yuytyr.online
+yvyeigh.com
 ywxohs.com
 yxdesign.art
 yxxq41.cc
