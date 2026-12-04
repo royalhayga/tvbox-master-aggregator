@@ -558,6 +558,7 @@ dmhyy.com
 dmxq39.com
 dns.watch
 dnvod.org
+dogpan.com
 domain.com
 donmedia.bonus-tv.ru
 dood.la
@@ -745,6 +746,7 @@ gimytv.co
 gimytv.com
 git.yylx.win
 gitcafe.net
+gitee.cn
 github.ednovas.xyz
 gitlink.org.cn
 global.apirun.xn--vsqw5hh18a8vw.com
@@ -1530,6 +1532,7 @@ pptv06.com
 ppw666.com
 ppxzy.net
 prasarbharti-nn.vidgyor.com
+pro.free.hr
 probabyml.com
 protokolldns.xyz
 prshinezenx.blog
@@ -1539,7 +1542,6 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
-qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
@@ -2039,6 +2041,7 @@ www.03yy.co
 www.0759ks.com
 www.1000007.com
 www.1234y.cc
+www.12377.cn
 www.1920lgzy.top
 www.2xiaopan.top
 www.2xiaozhan.top
@@ -2340,6 +2343,7 @@ www.nxgqmy.com
 www.nycvod.com
 www.oichaw.com
 www.omnys.com
+www.openatom.org
 www.pangujiexi.cc
 www.panhuajuan.cc
 www.pg8090.com
@@ -2378,6 +2382,7 @@ www.shhuiru.com
 www.shwopu.com
 www.siren93.com
 www.sitanfu.net
+www.sizhengxt.com
 www.skymp4.com
 www.sohumama.com
 www.sotvla.cc
@@ -2629,6 +2634,7 @@ yingzi.ee
 yinsd1.sbs
 yiqiys.com
 yitingshu.com
+yiyongji.page.gd
 yj1211.work
 yjzy.me
 yk.shaozeyy.com
