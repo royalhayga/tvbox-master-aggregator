@@ -85,7 +85,6 @@
 @@||5721004.xyz^
 @@||58hu.com^
 @@||5bf7b725107e5.streamlock.net^
-@@||5ddce30eb4b55.streamlock.net^
 @@||5dy6.vip^
 @@||5e73cf528f404.streamlock.net^
 @@||5f2c1b0d880e5.streamlock.net^
@@ -190,7 +189,6 @@
 @@||aliys.cn^
 @@||alloforfait.fr^
 @@||alwifaklive.info^
-@@||amchls.wns.live^
 @@||amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv^
 @@||amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv^
 @@||amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv^
@@ -332,7 +330,6 @@
 @@||bdys.me^
 @@||bdys01.com^
 @@||beddysongs.com^
-@@||bellnewyork.org^
 @@||belwfufv.cc^
 @@||bfapi.cyou^
 @@||bfvp26.com^
@@ -558,7 +555,6 @@
 @@||dmxq39.com^
 @@||dns.watch^
 @@||dnvod.org^
-@@||dogpan.com^
 @@||domain.com^
 @@||donmedia.bonus-tv.ru^
 @@||dood.la^
@@ -746,7 +742,6 @@
 @@||gimytv.com^
 @@||git.yylx.win^
 @@||gitcafe.net^
-@@||gitee.cn^
 @@||github.ednovas.xyz^
 @@||gitlink.org.cn^
 @@||global.apirun.xn--vsqw5hh18a8vw.com^
@@ -1118,6 +1113,7 @@
 @@||libfabu.com^
 @@||libhd.com^
 @@||libvio.app^
+@@||libvio.host^
 @@||libvio.me^
 @@||libvio.run^
 @@||libviobd.com^
@@ -2041,7 +2037,6 @@
 @@||www.0759ks.com^
 @@||www.1000007.com^
 @@||www.1234y.cc^
-@@||www.12377.cn^
 @@||www.1920lgzy.top^
 @@||www.2xiaopan.top^
 @@||www.2xiaozhan.top^
@@ -2343,7 +2338,6 @@
 @@||www.nycvod.com^
 @@||www.oichaw.com^
 @@||www.omnys.com^
-@@||www.openatom.org^
 @@||www.pangujiexi.cc^
 @@||www.panhuajuan.cc^
 @@||www.pg8090.com^
@@ -2382,7 +2376,6 @@
 @@||www.shwopu.com^
 @@||www.siren93.com^
 @@||www.sitanfu.net^
-@@||www.sizhengxt.com^
 @@||www.skymp4.com^
 @@||www.sohumama.com^
 @@||www.sotvla.cc^
@@ -2634,7 +2627,6 @@
 @@||yinsd1.sbs^
 @@||yiqiys.com^
 @@||yitingshu.com^
-@@||yiyongji.page.gd^
 @@||yj1211.work^
 @@||yjzy.me^
 @@||yk.shaozeyy.com^
