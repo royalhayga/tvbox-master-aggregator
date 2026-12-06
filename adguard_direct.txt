@@ -189,6 +189,7 @@
 @@||aliys.cn^
 @@||alloforfait.fr^
 @@||alwifaklive.info^
+@@||amchls.wns.live^
 @@||amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv^
 @@||amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv^
 @@||amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv^
@@ -349,6 +350,7 @@
 @@||bp-resource-dfl.bestv.cn^
 @@||bp.tvbox.cam^
 @@||bpcdnmanprod.nexttv.ht.hr^
+@@||broadcast1.radioponiente.org^
 @@||broadcasting-channels.com^
 @@||brovod.com^
 @@||bshzjjgq.cc^
@@ -555,6 +557,7 @@
 @@||dmxq39.com^
 @@||dns.watch^
 @@||dnvod.org^
+@@||dogpan.com^
 @@||domain.com^
 @@||donmedia.bonus-tv.ru^
 @@||dood.la^
@@ -604,6 +607,7 @@
 @@||edge.essastream.com^
 @@||edge.fastpublish.me^
 @@||edge.medcom.id^
+@@||edge01.cdn.omxx.net^
 @@||edge11.vedge.infomaniak.com^
 @@||edge20.vedge.infomaniak.com^
 @@||ee55ff.com^
@@ -742,6 +746,7 @@
 @@||gimytv.com^
 @@||git.yylx.win^
 @@||gitcafe.net^
+@@||gitee.cn^
 @@||github.ednovas.xyz^
 @@||gitlink.org.cn^
 @@||global.apirun.xn--vsqw5hh18a8vw.com^
@@ -1563,7 +1568,6 @@
 @@||qmao.net^
 @@||qmbo.cn^
 @@||qmplaylet.com^
-@@||qn.fqcdn.cn^
 @@||qn63.com^
 @@||qndjy.com^
 @@||qnmp4.com^
@@ -1749,6 +1753,7 @@
 @@||stream.hc2tv.bj^
 @@||stream.logichost.in^
 @@||stream.mcquack.net^
+@@||stream.onecloudlive.in^
 @@||stream.ottlive.co.in^
 @@||stream.qaztv.kz^
 @@||stream.shams.tv^
@@ -1901,6 +1906,7 @@
 @@||v.xlys.ltd.ua^
 @@||v.zlyka1.com^
 @@||v.zzdacou.com^
+@@||v1.mediastreaming.ro^
 @@||v1.tustreaming.cl^
 @@||v13.fentvoss.com^
 @@||v2.tustreaming.cl^
@@ -2037,6 +2043,7 @@
 @@||www.0759ks.com^
 @@||www.1000007.com^
 @@||www.1234y.cc^
+@@||www.12377.cn^
 @@||www.1920lgzy.top^
 @@||www.2xiaopan.top^
 @@||www.2xiaozhan.top^
@@ -2163,6 +2170,7 @@
 @@||www.diemi.cc^
 @@||www.dmand5.com^
 @@||www.dora-video.cn^
+@@||www.douy32mf.top^
 @@||www.drdm.fun^
 @@||www.dsmart.com.tr^
 @@||www.dsxysproo.com^
@@ -2338,6 +2346,7 @@
 @@||www.nycvod.com^
 @@||www.oichaw.com^
 @@||www.omnys.com^
+@@||www.openatom.org^
 @@||www.pangujiexi.cc^
 @@||www.panhuajuan.cc^
 @@||www.pg8090.com^
@@ -2376,6 +2385,7 @@
 @@||www.shwopu.com^
 @@||www.siren93.com^
 @@||www.sitanfu.net^
+@@||www.sizhengxt.com^
 @@||www.skymp4.com^
 @@||www.sohumama.com^
 @@||www.sotvla.cc^
@@ -2627,6 +2637,7 @@
 @@||yinsd1.sbs^
 @@||yiqiys.com^
 @@||yitingshu.com^
+@@||yiyongji.page.gd^
 @@||yj1211.work^
 @@||yjzy.me^
 @@||yk.shaozeyy.com^

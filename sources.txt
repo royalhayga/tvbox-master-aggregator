@@ -1,4 +1,4 @@
-# 2026-12-05 10:12:07
+# 2026-12-06 09:53:56
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2253,8 +2253,14 @@ https://catbox.n13.club/t4/tangdou.php
 [金鹰] 🐝蜻蜓┃广播
 https://catbox.n13.club/t4/qingting.php
 
-[2] 王林丨免扫
-https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/JS/AppGet.js
+[2] 极致 | 免扫
+https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/极影.js
+
+[2] 简易 | 免扫
+https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js
+
+[2] 果果丨短剧合集
+https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py
 
 [2] 星芽｜短剧合集
 https://gitee.com/fuleishu/fulei/raw/master/json/星芽短剧.py
