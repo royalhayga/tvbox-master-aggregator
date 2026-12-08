@@ -344,6 +344,7 @@
 @@||bljiex.cc^
 @@||bloxd.io^
 @@||boldgrid.com^
+@@||botflix.tv^
 @@||bozrc.com^
 @@||bp-resource-dfl.bestv.cn^
 @@||bp.tvbox.cam^
@@ -1199,6 +1200,7 @@
 @@||livea2cnn.digicom.al^
 @@||liveingesta318.cdnmedia.tv^
 @@||livelegitpro.in^
+@@||liveout.btzx.com.cn^
 @@||liveplus.lzr.com.cn^
 @@||livestream-bt.nmtv.cn^
 @@||livestream.a3sv.ro^
@@ -1540,7 +1542,6 @@
 @@||pt.sxtv.top^
 @@||ptt.red^
 @@||q2cyl7.cdnedge.live^
-@@||qcfile.qcrmt.com^
 @@||qdys1.cc^
 @@||qdys2.cc^
 @@||qemao.com^
@@ -1750,7 +1751,6 @@
 @@||stream.berosat.live^
 @@||stream.hc2tv.bj^
 @@||stream.logichost.in^
-@@||stream.mcquack.net^
 @@||stream.onecloudlive.in^
 @@||stream.ottlive.co.in^
 @@||stream.qaztv.kz^
@@ -1953,7 +1953,6 @@
 @@||vip.zykbf.com^
 @@||vip1.fhbf9.com^
 @@||vip1.slbfsl.com^
-@@||vip1.xinketongxun.fun^
 @@||vip1949.com^
 @@||vip2.fhbf9.com^
 @@||vip2.slbfsl.com^
