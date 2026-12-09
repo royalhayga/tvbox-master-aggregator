@@ -85,15 +85,6 @@
       "filterable": 0
     },
     {
-      "key": "919TY",
-      "name": "🏅┆919┆体育",
-      "type": 3,
-      "api": "csp_C919TY",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 1
-    },
-    {
       "key": "AppV7 | 小黄人",
       "name": "💥黄人┃秒播💥",
       "type": 3,

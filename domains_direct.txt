@@ -13,7 +13,6 @@
 115567.xyz
 123av.fun
 123pan.cn
-123panfx.com
 13937899.xyz
 142856.xyz
 14sn.1psisk.com
@@ -487,10 +486,8 @@ cyber.920410.xyz
 cyepzjnb.com
 cyscyy.com
 cz01.me
-cz01.tv
 cz01.vip
 czspp.com
-czzy.top
 czzytv77.com
 d5.tv360.ca
 d862cp.cdnedge.live
@@ -556,7 +553,6 @@ dmhyy.com
 dmxq39.com
 dns.watch
 dnvod.org
-dogpan.com
 domain.com
 donmedia.bonus-tv.ru
 dood.la
@@ -745,7 +741,6 @@ gimytv.co
 gimytv.com
 git.yylx.win
 gitcafe.net
-gitee.cn
 github.ednovas.xyz
 gitlink.org.cn
 global.apirun.xn--vsqw5hh18a8vw.com
@@ -851,7 +846,6 @@ hongniuzy.net
 hongniuzy2.com
 hongniuzy3.com
 hongton.com
-honhon.wya6.com
 hostcli.com
 hqvod.com
 hr0592.cn
@@ -935,7 +929,6 @@ iuys2.cc
 iyf.lv
 iysdq.tv
 izhida.com
-j-so.com
 j2r7q.top
 j7y675.com
 jable.sbs
@@ -1114,14 +1107,11 @@ lextertv300.com
 lezhutv.com
 lg.tvcms.top
 lhej.txcy-emo.buzz
-libfabu.com
 libhd.com
-libvio.app
 libvio.host
 libvio.me
 libvio.run
 libviobd.com
-libviofabu.com
 like.xn--z7x900a.live
 line.premiumpowers.net
 lingkartv.com
@@ -1476,7 +1466,6 @@ pan.ecve.cn
 pan.mediy.cn
 pan.szfx.top
 pan.vma.cc
-pan1.me
 pandalive.co.kr
 pandown.pro
 panel.host-live.com
@@ -1542,6 +1531,7 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
+qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
@@ -2011,7 +2001,6 @@ wknd.sjzstv.sbs
 wkvip.net
 wlmrpodg.cc
 wlq.pmjqlw8.com
-wn4k.com
 wobge.run.goorm.io
 woknyy.cn
 wolongzy.cc
@@ -2041,7 +2030,6 @@ www.03yy.co
 www.0759ks.com
 www.1000007.com
 www.1234y.cc
-www.12377.cn
 www.1920lgzy.top
 www.2xiaopan.top
 www.2xiaozhan.top
@@ -2078,7 +2066,6 @@ www.7xi.tv
 www.80yy3.com
 www.82mao.com
 www.888dav.com
-www.88kanqiu.one
 www.88tv.net
 www.8hysw.com
 www.91panta.cn
@@ -2201,7 +2188,6 @@ www.gs4x7nq4.com
 www.gsjtlxy.top
 www.guahd.com
 www.guan-feng.com
-www.guangya.net
 www.gugu3.com
 www.guipian365.com
 www.gymboreejn.com
@@ -2275,6 +2261,7 @@ www.lggys.cn
 www.lggys.com
 www.lgmt.cc
 www.lgyy.vip
+www.libvio.app
 www.libvio.fun
 www.libvio.mov
 www.libvio.pw
@@ -2344,7 +2331,6 @@ www.nxgqmy.com
 www.nycvod.com
 www.oichaw.com
 www.omnys.com
-www.openatom.org
 www.pangujiexi.cc
 www.panhuajuan.cc
 www.pg8090.com
@@ -2364,7 +2350,6 @@ www.qiushui.vip
 www.qiuxia360.com
 www.qiyoudy1.com
 www.qkw1.cc
-www.qncool.com
 www.qnhot.com
 www.qnnull.com
 www.qyzf88.com
@@ -2383,7 +2368,6 @@ www.shhuiru.com
 www.shwopu.com
 www.siren93.com
 www.sitanfu.net
-www.sizhengxt.com
 www.skymp4.com
 www.sohumama.com
 www.sotvla.cc
@@ -2410,8 +2394,6 @@ www.tdgo.shop
 www.thegtcnetwork.com
 www.ths864.com
 www.tianyiso.com
-www.tiu6.cn
-www.tjrongze.com
 www.tonglicable.com
 www.ttdm.me
 www.ttmja.com
@@ -2431,7 +2413,6 @@ www.wangfei.live
 www.wangfei.tv
 www.weiyuntv.com
 www.wexwp.cc
-www.whhyn.com
 www.wo4k.com
 www.wo4k.net
 www.wogg.live
@@ -2635,7 +2616,6 @@ yingzi.ee
 yinsd1.sbs
 yiqiys.com
 yitingshu.com
-yiyongji.page.gd
 yj1211.work
 yjzy.me
 yk.shaozeyy.com
