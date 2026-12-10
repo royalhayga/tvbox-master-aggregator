@@ -1,4 +1,4 @@
-# 2026-12-09 14:16:16
+# 2026-12-10 16:22:24
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -1911,6 +1911,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Ncat.p
 💎OleLive┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/OleLive.py
 
+💎R星精选┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/R星精选.py
+
 💎SZYS┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/SZYS.py
 
@@ -1929,8 +1932,14 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/jsdb.p
 💎libvio┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/libvio.py
 
+💎ts7v┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ts7v.py
+
 💎世界听书┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
+
+💎久久瑟瑟┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/久久瑟瑟.py
 
 💎剧王短剧┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/剧王短剧.py
@@ -1941,11 +1950,26 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华数
 💎华谊影视┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华谊影视.py
 
+💎咪咕AI┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/咪咕AI.py
+
 💎哔哩直播┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩直播.py
 
+💎小钢炮┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/小钢炮.py
+
 💎星芽短剧┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/星芽短剧.py
+
+💎柚子短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/柚子短剧.py
+
+💎橙子短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙子短剧.py
+
+💎橙果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙果短剧.py
 
 💎爱听音乐┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱听音乐.py
@@ -1955,6 +1979,18 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/红果
 
 💎网络直播┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/网络直播.py
+
+💎芒果AI┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/芒果AI.py
+
+💎西瓜短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/西瓜短剧.py
+
+💎超短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/超短剧.py
+
+💎野果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/野果短剧.py
 
 💎闪雷┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/闪雷.py

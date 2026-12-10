@@ -1,12 +1,14 @@
 # TVBox 纯增量补充放行域名直连列表 (与 blackmatrix7 0 重叠)
 0472.org
 061899.xyz
+0pc2j05v.miguai01.top
 1.star2.cn
 10010888.xyz
 100km.top
 1010941.xyz
 1080zyku.com
 10j99.cdnedge.live
+11.rcaxjbslz.cc
 112114.xyz
 113276.xyz
 114bate.com
@@ -102,6 +104,7 @@
 66686.xyz
 66dpw.vip
 6a7nnf7.com
+6qj9trdku.cdsa3az.com
 6vv.app
 70066.cc
 71us.tov7yi5pxg.cc
@@ -117,6 +120,7 @@
 85128.net
 85k.ltd
 86516.tk
+874262.wbwoysui.cc
 87735d5.com
 887717.xyz
 888mov.com
@@ -186,7 +190,6 @@ alist.xn--z7x900a.live
 aliys.cn
 alloforfait.fr
 alwifaklive.info
-amchls.wns.live
 amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv
 amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv
 amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv
@@ -231,6 +234,7 @@ api.apilyzy.com
 api.btstu.cn
 api.ckflv.cn
 api.cnmcom.com
+api.cztvapp.com
 api.foxzyapi.com
 api.fqzy.cc
 api.heiapi.cc
@@ -260,6 +264,7 @@ api.zeqaht.com
 api.ztcgi.com
 api1.bffree.cn
 api123.adys.app
+api2.chengguodj.com
 api2.rinhome.com
 apiapplbys.lbys.app
 apibdzy.com
@@ -328,6 +333,7 @@ bdpsjp.com
 bdys.me
 bdys01.com
 beddysongs.com
+bellnewyork.org
 belwfufv.cc
 bfapi.cyou
 bfvp26.com
@@ -487,6 +493,7 @@ cyepzjnb.com
 cyscyy.com
 cz01.me
 cz01.vip
+czfxa.com
 czspp.com
 czzytv77.com
 d5.tv360.ca
@@ -553,6 +560,7 @@ dmhyy.com
 dmxq39.com
 dns.watch
 dnvod.org
+dogpan.com
 domain.com
 donmedia.bonus-tv.ru
 dood.la
@@ -614,6 +622,7 @@ emuywhat.buzz
 en.tvpunjab.com
 enbymae.com
 enhd.ar
+eojj.ktotezdj.cc
 epg.cdn.loc.cc
 epg.iill.top
 epg.kanya.io
@@ -711,6 +720,8 @@ fyys9.fytd.top
 fzcrym.link
 fzms12.cc
 g4wlkqp8l23a-hls-live.5centscdn.com
+g5h6i7j8.fffqqq197.cc
+g5h6i7j8.mangguoai2.cc
 g5nl6xoalpq6-hls-live.5centscdn.com
 g70j.bbkjtp.com
 gaoqing.la
@@ -741,6 +752,7 @@ gimytv.co
 gimytv.com
 git.yylx.win
 gitcafe.net
+gitee.cn
 github.ednovas.xyz
 gitlink.org.cn
 global.apirun.xn--vsqw5hh18a8vw.com
@@ -882,8 +894,10 @@ i24newshebrew-cdn.encoders.immergo.tv
 i275.com
 iappht.vip
 idpf.org
+iegeewiet-4mag.hscwang26y2m.xyz
 ifmjkkccd.cc
 ifn.watch
+igtcqqindd4.icu
 iili.io
 ijycnd.com
 ik9.cc
@@ -941,6 +955,7 @@ jdys.art
 jdzsm.cn
 je40u.cdnedge.live
 jennyhow.com
+jg-cgdj.yvyjdhr.com
 jhs7.makeup
 jiabaide.cn
 jianyunys.com
@@ -1135,7 +1150,6 @@ live-news.asharq.com
 live-stream.dvb.no
 live-stream.skynewsarabia.com
 live-us1.thaimomo.com
-live.264788.xyz
 live.alarabiya.net
 live.alissahost.net
 live.artidijitalmedya.com
@@ -1421,6 +1435,7 @@ nowhls.wns.live
 npcq.cn
 nrzj.vip
 nsapps.cn
+nsdt.xn--54qp12amjan80d.cn
 ntfeiyu.com
 nue01-edge01.itdc.ge
 nuevodiario01.streamprolive.com
@@ -1492,6 +1507,7 @@ physvod.com
 pianku.online
 piankuww.com
 pic.850930.xyz
+pic.qnlycc.cn
 pic7.fukit.cn
 picsum.photos
 pigav.ws
@@ -1531,7 +1547,6 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
-qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
@@ -1602,6 +1617,7 @@ rpprod.hbbtv.cdn.cra.cz
 rqtq.mom
 rqxk.gdata.fun
 rrys25.com
+rtlu.ktotezdj.cc
 rtm-player.glueapi.io
 rtvelivestream.rtve.es
 ruv.xxkk7.com
@@ -1754,7 +1770,6 @@ stream1.28tv.online
 stream1.bitred.cl
 stream1.freetv.fun
 stream2.live-stream.ro
-stream8.cinerama.uz
 streamhg.com
 streaming-android.freshnewsasia.tv
 streaming-live.rtp.pt
@@ -1825,6 +1840,7 @@ toptv15.cyou
 toptv925.click
 toule.top
 trjyingshi.com
+ts7v.yjyrdzu2p1.pro
 tt.iitvba.com
 tudou.lvdoui.top
 tupian.click
@@ -1854,6 +1870,7 @@ tvn3.chowdhury-shaheb.com
 tvpanpan.site
 tvpnlogopeu.samsungcloud.tv
 tvr-info.lg.mncdn.com
+tvriyv.shanekids.com
 tvsen6.aynaott.com
 tvstream.az
 tvu.umsa.bo
@@ -2030,6 +2047,7 @@ www.03yy.co
 www.0759ks.com
 www.1000007.com
 www.1234y.cc
+www.12377.cn
 www.1920lgzy.top
 www.2xiaopan.top
 www.2xiaozhan.top
@@ -2331,6 +2349,7 @@ www.nxgqmy.com
 www.nycvod.com
 www.oichaw.com
 www.omnys.com
+www.openatom.org
 www.pangujiexi.cc
 www.panhuajuan.cc
 www.pg8090.com
@@ -2368,6 +2387,7 @@ www.shhuiru.com
 www.shwopu.com
 www.siren93.com
 www.sitanfu.net
+www.sizhengxt.com
 www.skymp4.com
 www.sohumama.com
 www.sotvla.cc
@@ -2394,6 +2414,7 @@ www.tdgo.shop
 www.thegtcnetwork.com
 www.ths864.com
 www.tianyiso.com
+www.tjrongze.com
 www.tonglicable.com
 www.ttdm.me
 www.ttmja.com
@@ -2486,6 +2507,7 @@ xbl2.pro
 xchina001.site
 xds2435u23422342342u.top
 xfys01.com
+xgh.xgh63k.com
 xgzyapi.com
 xh1.xn--yetu07f.icu
 xhamster1.desi
@@ -2512,6 +2534,7 @@ xiaoxin.1080p.me
 xiaoxintv.com
 xiaoyakankan.com
 xifanacg.com
+xiguaai.net
 xiguadh.com
 xiguazy.tv
 xingba111.com
@@ -2604,6 +2627,7 @@ yemu.xyz
 yese.co
 yfeil.com
 yg81.bpy0rd.com
+ygdj27.com
 yidouge.com
 yikm.net
 yikucun.com
@@ -2616,6 +2640,7 @@ yingzi.ee
 yinsd1.sbs
 yiqiys.com
 yitingshu.com
+yiyongji.page.gd
 yj1211.work
 yjzy.me
 yk.shaozeyy.com
@@ -2629,6 +2654,7 @@ youku.xm08.cn
 youliao88.com
 youte.ml
 youtv.live
+youzidj.com
 yoyo188.dynv6.net
 yparse.com
 ypmnkbb.saejeuj.com
