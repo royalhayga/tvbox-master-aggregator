@@ -1,4 +1,4 @@
-# 2026-12-10 16:22:24
+# 2026-12-11 17:38:58
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2475,20 +2475,20 @@ http://ffzy.tv/api.php/provide/vod
 [vv] 影视 • 索尼[直连]
 https://suoniapi.com/api.php/provide/vod/at/xml
 
-[vv] 影视 • 卧龙资源[直连]
-https://wolongzyw.com/api.php/provide/vod
-
 [vv] 影视 • 尤酷[直连]
 https://api.ukuapi.com/api.php/provide/vod
 
 [vv] 影视 • 建安
 http://154.219.117.232:9981/jacloudapi.php/provide/vod
 
-[vv] 影视 • 金蝉
-https://zy.jinchancaiji.com/api.php/provide/vod
+[vv] 影视 • 巨量
+https://api.juliang.live/api/provide/vod
 
-[vv] 影视 • 小绵阳
-https://vs.okcdn100.top/api.php/provide/vod
+[vv] 影视 • 魔都
+https://caiji.moduapi.cc/api.php/provide/vod
+
+[vv] 影视 • 最大
+https://api.zuidapi.com/api.php/provide/vod
 
 [00000] 音乐-蜻蜓-点我切换线路-(公众号老猫迷)
 https://catbox.n13.club/t9/qingting.php
@@ -2825,9 +2825,6 @@ https://yayazy2.com/api.php/provide/vod/at/xml
 
 [我的] 追剧吧
 https://zjuba.vip/api.php/provide/vod
-
-[我的] 最大资源
-https://api.zuidapi.com/api.php/provide/vod
 
 [直播] 星牙┃短剧
 https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py

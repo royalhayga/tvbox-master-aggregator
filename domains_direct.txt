@@ -1027,7 +1027,6 @@ jx.52ruo.cc
 jx.58g8.com
 jx.777jiexi.com
 jx.77flv.cc
-jx.789jiexi.net
 jx.84jia.com
 jx.ccabc.cc
 jx.daiguaji.com
@@ -1136,7 +1135,6 @@ lite.cn2gias.uk
 liucn.cc
 liumingye.cn
 live-evg11.tv360.bitel.com.pe
-live-evg2.tv360.metfone.com.kh
 live-evg5.tv360.bitel.com.pe
 live-evg7.tv360.bitel.com.pe
 live-hls-7agy.livepush.io
@@ -1166,6 +1164,7 @@ live.gdtv.ah.cn
 live.i-news.tv
 live.iill.top
 live.ipstream.it
+live.krongkhmernews.com.kh
 live.kwikmotion.com
 live.metshop.top
 live.miracleonline.org
@@ -1197,6 +1196,7 @@ live12.xiazhix1.top
 live2.alalam.ir
 live2.cdnbridge.tv
 live2.snn.ir
+live2.tensila.com
 live3.acangroup.org
 live3vox.antenaplay.ro
 live4.presstv.ir
@@ -1529,6 +1529,7 @@ playr.top
 pnt.janusmedia.tv
 pnwkult.com
 pomo.mom
+pomo4k.mom
 pornlulu.net
 potplayer.org
 pouyun.com
@@ -1757,6 +1758,7 @@ stream.beninwebtv.bj
 stream.berosat.live
 stream.hc2tv.bj
 stream.logichost.in
+stream.ocionews.com
 stream.onecloudlive.in
 stream.ottlive.co.in
 stream.qaztv.kz
@@ -1858,6 +1860,7 @@ tv.iill.top
 tv.laohu.cool
 tv.lxyy.club
 tv.mediacp.eu
+tv.ocionews.com
 tv.xn--yhqu5zs87a.top
 tv.yy-fun.cc
 tv.yydsys.cc
@@ -1896,6 +1899,7 @@ us.ci
 us.kg
 utv1.hqtvzb.com
 uu-cms.com
+uulook.top
 uumnet.com
 uutb.centos.chat
 uutu.efjhl.cn
@@ -1977,7 +1981,6 @@ vodzong.mjunoon.tv
 voflix.com
 vqh.z4shq2v.com
 vres.a357899.cn
-vs.okcdn100.top
 vuecloudrb.com
 vumjtkcnc.cc
 vv.229d.cn
@@ -2200,6 +2203,7 @@ www.freeok.vip
 www.freetv.top
 www.freeys.cc
 www.fuju2024.cc
+www.galaxytvonline.com
 www.gdjwjch.com
 www.gntv.cc
 www.gs4x7nq4.com
@@ -2247,6 +2251,7 @@ www.jldfac.com
 www.jlspyy.com.cn
 www.jscrzn.com
 www.jspxxh.com
+www.juchangtv.cc
 www.juhebd.com
 www.jumengwu.com
 www.juzong01.me
@@ -2349,6 +2354,9 @@ www.nxgqmy.com
 www.nycvod.com
 www.oichaw.com
 www.omnys.com
+www.omo1.cc
+www.omo2.cc
+www.omo3.cc
 www.openatom.org
 www.pangujiexi.cc
 www.panhuajuan.cc
@@ -2479,6 +2487,7 @@ www.yu992.com
 www.yumus.cn
 www.yunso.net
 www.yunwuee.icu
+www.yxxq25.cc
 www.yyds.one
 www.zgbdzs.com
 www.zghhjt.com
@@ -2732,7 +2741,6 @@ zuidapi.com
 zuidazy.co
 zuidazy.me
 zxzj.vip
-zy.jinchancaiji.com
 zyxpedu.com
 zzoc.cc
 zzxiaohua1.top
