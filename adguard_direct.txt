@@ -118,7 +118,6 @@
 @@||8090.la^
 @@||8090g.cn^
 @@||85128.net^
-@@||85k.ltd^
 @@||86516.tk^
 @@||874262.wbwoysui.cc^
 @@||87735d5.com^
@@ -273,6 +272,8 @@
 @@||apiimg.com^
 @@||apilj.com^
 @@||apilsbzy1.com^
+@@||apinew.qksov.com^
+@@||apinew.qwepe.com^
 @@||apittzy.com^
 @@||apiyhzy.com^
 @@||apiyutu.com^
@@ -291,8 +292,6 @@
 @@||appcms.htsp4k.top^
 @@||appcms.ll4k.xyz^
 @@||appcms.tzys.xyz^
-@@||apple.xn--9kqr9lk79c.top^
-@@||apple.xn--kwr743m.top^
 @@||appmovie.art^
 @@||aqx1.8uyp35j.com^
 @@||artcoast.cc^
@@ -379,7 +378,6 @@
 @@||c98db5952cb54b358365984178fb898a.msvdn.net^
 @@||c9z7j.top^
 @@||caiji.diyizy.net^
-@@||caiji.kczyapi.com^
 @@||caiji.kuaichezy.org^
 @@||caiji.naichaapi.com^
 @@||caiji.qhzyapi.com^
@@ -560,7 +558,6 @@
 @@||dmxq39.com^
 @@||dns.watch^
 @@||dnvod.org^
-@@||dogpan.com^
 @@||domain.com^
 @@||donmedia.bonus-tv.ru^
 @@||dood.la^
@@ -693,7 +690,6 @@
 @@||fmbox.cc^
 @@||fmys.top^
 @@||fofo22.com^
-@@||fofoyy.tv^
 @@||fongmi.cc^
 @@||foshanshow.com^
 @@||fositv.com^
@@ -752,7 +748,6 @@
 @@||gimytv.com^
 @@||git.yylx.win^
 @@||gitcafe.net^
-@@||gitee.cn^
 @@||github.ednovas.xyz^
 @@||gitlink.org.cn^
 @@||global.apirun.xn--vsqw5hh18a8vw.com^
@@ -782,6 +777,10 @@
 @@||gw7.cc^
 @@||gxyd.484947.xyz^
 @@||gxyj.org^
+@@||gzapi.45366fut.com^
+@@||gzapi.n55zw7th.com^
+@@||gzapi.tt9butrf.com^
+@@||gzapi.unggfd5u.com^
 @@||gzsns.com^
 @@||gzwlr.com^
 @@||h05j.883rm9.com^
@@ -939,7 +938,6 @@
 @@||iseseav101.buzz^
 @@||itv666.cc^
 @@||itvba.xyz^
-@@||iuys2.cc^
 @@||iyf.lv^
 @@||iysdq.tv^
 @@||izhida.com^
@@ -968,7 +966,6 @@
 @@||jingpinx.com^
 @@||jinlidj.com^
 @@||jinyingzy.com^
-@@||jiongciyuan.org^
 @@||jiotv.catchup.cdn.jio.com^
 @@||jiotvimages.cdn.jio.com^
 @@||jipinvip.com^
@@ -1204,7 +1201,6 @@
 @@||livea2cnn.digicom.al^
 @@||liveingesta318.cdnmedia.tv^
 @@||livelegitpro.in^
-@@||liveout.btzx.com.cn^
 @@||liveplus.lzr.com.cn^
 @@||livestream-bt.nmtv.cn^
 @@||livestream.a3sv.ro^
@@ -1269,11 +1265,9 @@
 @@||m.slwgb.com^
 @@||m.suanban.vip^
 @@||m.ting15.com^
-@@||m.u77.net^
 @@||m.xian372.top^
 @@||m.y469.org^
 @@||m.ycblcw.com^
-@@||m.yingmeng.net^
 @@||m.yncmfs.com^
 @@||m.yqfrzx.cn^
 @@||m.zjuys.com^
@@ -1315,7 +1309,6 @@
 @@||mfsp33.top^
 @@||mgtv.ottiptv.cc^
 @@||mgzyz1.com^
-@@||mi2ys.com^
 @@||miai9.cc^
 @@||miao101.com^
 @@||miaotvs.cn^
@@ -1520,7 +1513,6 @@
 @@||player.77lehuo.com^
 @@||player.castr.com^
 @@||player.gimy.bot^
-@@||player.hw8.lol^
 @@||player.instantvideocloud.net^
 @@||player.mrgaocloud.com^
 @@||playerjy.com^
@@ -1646,6 +1638,7 @@
 @@||sc1080.top^
 @@||sd.sduc.site^
 @@||sd343444.vodu.store^
+@@||sdapi.wjwyms.com^
 @@||sdgtrl.com^
 @@||sdzhgt.com^
 @@||sdzyapi.com^
@@ -1810,7 +1803,6 @@
 @@||t.freetv.fun^
 @@||t66yy.cc^
 @@||taiee.xyz^
-@@||taiquantv.com^
 @@||takeoff.jetstre.am^
 @@||tangxinvlog.app^
 @@||tangxinvlog.pro^
@@ -1868,7 +1860,6 @@
 @@||tv7bharat.tv^
 @@||tvbox.vip^
 @@||tvfile.jyrmt.cn^
-@@||tvmvip.com^
 @@||tvn3.chowdhury-shaheb.com^
 @@||tvpanpan.site^
 @@||tvpnlogopeu.samsungcloud.tv^
@@ -1901,7 +1892,6 @@
 @@||uu-cms.com^
 @@||uulook.top^
 @@||uumnet.com^
-@@||uutb.centos.chat^
 @@||uutu.efjhl.cn^
 @@||uutu.top^
 @@||uvod.tv^
@@ -2049,8 +2039,6 @@
 @@||www.03yy.co^
 @@||www.0759ks.com^
 @@||www.1000007.com^
-@@||www.1234y.cc^
-@@||www.12377.cn^
 @@||www.1920lgzy.top^
 @@||www.2xiaopan.top^
 @@||www.2xiaozhan.top^
@@ -2105,7 +2093,6 @@
 @@||www.ainidj.com^
 @@||www.aipan.me^
 @@||www.airfun.fun^
-@@||www.airpurging.com^
 @@||www.alaqsanet.news^
 @@||www.alkywg.com^
 @@||www.amixtv.com^
@@ -2165,15 +2152,12 @@
 @@||www.dandanju.cc^
 @@||www.dandanqi.cc^
 @@||www.dapian1234.com^
-@@||www.daquan9.cc^
 @@||www.dbmp4.com^
 @@||www.ddkk.tv^
-@@||www.ddzw.cn^
 @@||www.dens.tv^
 @@||www.desde-paraguay.com^
 @@||www.dgjiawu.com^
 @@||www.dianying100.online^
-@@||www.diemi.cc^
 @@||www.dmand5.com^
 @@||www.dora-video.cn^
 @@||www.douy32mf.top^
@@ -2211,11 +2195,9 @@
 @@||www.guahd.com^
 @@||www.guan-feng.com^
 @@||www.gugu3.com^
-@@||www.guipian365.com^
 @@||www.gymboreejn.com^
 @@||www.hahads.com^
 @@||www.hangtong168.com^
-@@||www.hanjukankan.com^
 @@||www.hanjutu.com^
 @@||www.hanjuzy.com^
 @@||www.hdmoli.me^
@@ -2236,7 +2218,6 @@
 @@||www.huolang.pro^
 @@||www.hwjh.cc^
 @@||www.i24news.tv^
-@@||www.iidie.com^
 @@||www.ingbo.tv^
 @@||www.inmi.app^
 @@||www.inpian.com^
@@ -2245,7 +2226,6 @@
 @@||www.jagcys.com^
 @@||www.jagobd.com^
 @@||www.jfxz689.com^
-@@||www.jinman6.com^
 @@||www.jkdy.cc^
 @@||www.jldfac.com^
 @@||www.jlspyy.com.cn^
@@ -2264,7 +2244,6 @@
 @@||www.keke7.app^
 @@||www.kf666888.cn^
 @@||www.kkys02.com^
-@@||www.kmeiju.com^
 @@||www.kpkuang.one^
 @@||www.ksnnhbj.com^
 @@||www.kuaibozy.com^
@@ -2308,7 +2287,6 @@
 @@||www.meijutt.net^
 @@||www.mfsp4k.top^
 @@||www.miaoys.cc^
-@@||www.midianshi.com^
 @@||www.milkidc.cn^
 @@||www.milvdou.fun^
 @@||www.miniku.cc^
@@ -2317,7 +2295,6 @@
 @@||www.mjtechinstall.com^
 @@||www.mmpanpan.site^
 @@||www.mochadj.com^
-@@||www.modiandy.com^
 @@||www.mongolsat.mn^
 @@||www.mp4ba.vip^
 @@||www.mp4br.com^
@@ -2332,14 +2309,12 @@
 @@||www.myd02.com^
 @@||www.naifei1.org^
 @@||www.ncat2.com^
-@@||www.ncshdxx.com^
 @@||www.netfly.tv^
 @@||www.nfjx.xyz^
 @@||www.nfyingshi.com^
 @@||www.nivod.vip^
 @@||www.nivod6.tv^
 @@||www.njjinwu.com^
-@@||www.njshunma.com^
 @@||www.nkdyw.us^
 @@||www.nktv.in^
 @@||www.nktvbangla.com^
@@ -2351,13 +2326,11 @@
 @@||www.npy.com.py^
 @@||www.nxflv.com^
 @@||www.nxgqmy.com^
-@@||www.nycvod.com^
 @@||www.oichaw.com^
 @@||www.omnys.com^
 @@||www.omo1.cc^
 @@||www.omo2.cc^
 @@||www.omo3.cc^
-@@||www.openatom.org^
 @@||www.pangujiexi.cc^
 @@||www.panhuajuan.cc^
 @@||www.pg8090.com^
@@ -2395,7 +2368,6 @@
 @@||www.shwopu.com^
 @@||www.siren93.com^
 @@||www.sitanfu.net^
-@@||www.sizhengxt.com^
 @@||www.skymp4.com^
 @@||www.sohumama.com^
 @@||www.sotvla.cc^
@@ -2422,8 +2394,6 @@
 @@||www.thegtcnetwork.com^
 @@||www.ths864.com^
 @@||www.tianyiso.com^
-@@||www.tjrongze.com^
-@@||www.tonglicable.com^
 @@||www.ttdm.me^
 @@||www.ttmja.com^
 @@||www.tv13gujarati.com^
@@ -2446,7 +2416,6 @@
 @@||www.wo4k.net^
 @@||www.wogg.live^
 @@||www.wuguiyy.cc^
-@@||www.wukamao.com^
 @@||www.wvod.tv^
 @@||www.wxtv.net^
 @@||www.wya6.cn^
@@ -2641,7 +2610,6 @@
 @@||yikm.net^
 @@||yikucun.com^
 @@||yinchunyu.com^
-@@||yingqu.net^
 @@||yingshidaquan.top^
 @@||yingszj.xn--654a.cc^
 @@||yingxivod.com^
@@ -2649,7 +2617,6 @@
 @@||yinsd1.sbs^
 @@||yiqiys.com^
 @@||yitingshu.com^
-@@||yiyongji.page.gd^
 @@||yj1211.work^
 @@||yjzy.me^
 @@||yk.shaozeyy.com^
@@ -2664,7 +2631,6 @@
 @@||youte.ml^
 @@||youtv.live^
 @@||youzidj.com^
-@@||yoyo188.dynv6.net^
 @@||yparse.com^
 @@||ypmnkbb.saejeuj.com^
 @@||ys.51baipiao.net^
@@ -2733,7 +2699,6 @@
 @@||zoomnews.info^
 @@||zproxy.org^
 @@||zqh2333.top^
-@@||zrys1.icu^
 @@||zsrenqi.xyz^
 @@||ztha.top^
 @@||ztzssz.com^

@@ -1,4 +1,4 @@
-# 2026-12-11 17:38:58
+# 2026-12-12 16:30:13
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2250,45 +2250,6 @@ https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
 [软件] 去看吧｜动漫
 https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
 
-[金鹰] 🐻黑狐┃影视
-https://catbox.n13.club/t4/heihu.php
-
-[金鹰] 🍎高清┃2K
-https://api.1080zyku.com/inc/apijson.php
-
-[金鹰] 🐂红牛┃采集
-https://www.hongniuzy2.com/api.php/provide/vod
-
-[金鹰] 🥣爱坤┃影视
-https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json
-
-[金鹰] 🥘微吧┃影视
-https://cjhwba.com/api.php/provide/vod
-
-[金鹰] 🎊索尼┃资源
-https://suoniapi.com/api.php/provide/vod/from/snm3u8
-
-[金鹰] 🌈琥珀┃影视
-https://www.huyaapi.com/api.php/provide/vod/from/hym3u8
-
-[金鹰] 🚄快车┃影视
-https://caiji.kczyapi.com/api.php/provide/vod
-
-[金鹰] 🔮星空┃影视
-https://api.tiankongapi.com/api.php/provide/vod
-
-[金鹰] 🇨🇳央视┃节目
-https://catbox.n13.club/t4/cntv.php
-
-[金鹰] 🏧MTV┃大全
-https://catbox.n13.club/t4/bili.php?id=bMTV
-
-[金鹰] 🍬糖豆┃广场舞
-https://catbox.n13.club/t4/tangdou.php
-
-[金鹰] 🐝蜻蜓┃广播
-https://catbox.n13.club/t4/qingting.php
-
 [2] 极致 | 免扫
 https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/极影.js
 
@@ -2712,6 +2673,9 @@ https://collect.wolongzy.cc/api.php/provide/vod
 [apple] 🎀光速┃采集
 http://api.guangsuapi.com/api.php/provide/vod
 
+[apple] 🎀红牛┃采集
+https://www.hongniuzy2.com/api.php/provide/vod
+
 [apple] 幸资源
 https://xzybb1.com/api.php/provide/vod/at/xml
 
@@ -2826,6 +2790,9 @@ https://yayazy2.com/api.php/provide/vod/at/xml
 [我的] 追剧吧
 https://zjuba.vip/api.php/provide/vod
 
+[直播] 🐝索尼资源
+https://suoniapi.com/api.php/provide/vod/from/snm3u8
+
 [直播] 星牙┃短剧
 https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py
 
@@ -2939,6 +2906,9 @@ https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8
 
 [直播] 🌼非凡┃资源🌼
 http://ffzy1.tv/api.php/provide/vod
+
+[直播] 🌼虎牙┃采集🌼
+https://www.huyaapi.com/api.php/provide/vod/from/hym3u8
 
 [直播] 🌼如意┃影视🌼
 http://cj.rycjapi.com/api.php/provide/vod
