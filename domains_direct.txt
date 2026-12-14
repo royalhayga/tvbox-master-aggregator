@@ -192,7 +192,6 @@ alist.xn--z7x900a.live
 aliys.cn
 alloforfait.fr
 alwifaklive.info
-amchls.wns.live
 amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv
 amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv
 amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv
@@ -1166,7 +1165,6 @@ live-news.asharq.com
 live-stream.dvb.no
 live-stream.skynewsarabia.com
 live-us1.thaimomo.com
-live.264788.xyz
 live.alarabiya.net
 live.alissahost.net
 live.artidijitalmedya.com
@@ -1223,6 +1221,7 @@ live77cdn2.antenaplay.ro
 livea2cnn.digicom.al
 liveingesta318.cdnmedia.tv
 livelegitpro.in
+liveout.btzx.com.cn
 liveplus.lzr.com.cn
 livestream-bt.nmtv.cn
 livestream.a3sv.ro
@@ -1568,6 +1567,7 @@ psbolddeltaco.site
 pt.sxtv.top
 ptt.red
 q2cyl7.cdnedge.live
+qcfile.qcrmt.com
 qdys1.cc
 qdys2.cc
 qemao.com
