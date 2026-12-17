@@ -1,4 +1,4 @@
-# 2026-12-16 13:11:16
+# 2026-12-17 08:03:41
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -23,6 +23,252 @@ https://jszyapi.com/api.php/provide/vod/
 
 💎main┃[BLACKMATRIX7]
 https://gh-proxy.com/https://raw.githubusercontent.com/blackmatrix7/main/script/zheye/server/main.py
+
+💎BLZB┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/BLZB.py
+
+💎Czsapp┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Czsapp.py
+
+💎Didahd┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Didahd.py
+
+💎GZYS┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/GZYS.py
+
+💎ITalkBBTV┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ITalkBBTV.py
+
+💎Ncat┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Ncat.py
+
+💎OleLive┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/OleLive.py
+
+💎R星精选┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/R星精选.py
+
+💎SZYS┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/SZYS.py
+
+💎TVB云播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/TVB云播.py
+
+💎WLZB┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.py
+
+💎XYDJ┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
+
+💎jsdb┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/jsdb.py
+
+💎libvio┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/libvio.py
+
+💎ts7v┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ts7v.py
+
+💎世界听书┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
+
+💎久久瑟瑟┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/久久瑟瑟.py
+
+💎剧王短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/剧王短剧.py
+
+💎华数┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华数.py
+
+💎华谊影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华谊影视.py
+
+💎咪咕AI┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/咪咕AI.py
+
+💎哔哩直播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩直播.py
+
+💎小钢炮┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/小钢炮.py
+
+💎星芽短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/星芽短剧.py
+
+💎柚子短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/柚子短剧.py
+
+💎橙子短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙子短剧.py
+
+💎橙果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙果短剧.py
+
+💎爱听音乐┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱听音乐.py
+
+💎红果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/红果短剧.py
+
+💎网络直播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/网络直播.py
+
+💎芒果AI┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/芒果AI.py
+
+💎西瓜短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/西瓜短剧.py
+
+💎超短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/超短剧.py
+
+💎野果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/野果短剧.py
+
+💎闪雷┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/闪雷.py
+
+💎APPV2┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/APPV2.py
+
+💎BLZB┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/BLZB.py
+
+💎GZYS┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/GZYS.py
+
+💎SZYS┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/SZYS.py
+
+💎WLZB┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.py
+
+💎XYDJ┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
+
+💎世界听书┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
+
+💎优酷视频┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/优酷视频.py
+
+💎偷乐短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/偷乐短剧.py
+
+💎光速影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/光速影视.py
+
+💎剧王短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/剧王短剧.py
+
+💎哔哩直播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩直播.py
+
+💎哔哩视频┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩视频.py
+
+💎嗨皮影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/嗨皮影视.py
+
+💎想看影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/想看影视.py
+
+💎星芽短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/星芽短剧.py
+
+💎河马短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/河马短剧.py
+
+💎火车影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/火车影视.py
+
+💎爱听音乐┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱听音乐.py
+
+💎爱奇艺┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱奇艺.py
+
+💎爱看短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱看短剧.py
+
+💎猎手影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/猎手影视.py
+
+💎甜圈短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/甜圈短剧.py
+
+💎红果短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/红果短剧.py
+
+💎网络直播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/网络直播.py
+
+💎美帕影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/美帕影视.py
+
+💎腾讯视频┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/腾讯视频.py
+
+💎芒果视频┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/芒果视频.py
+
+💎追星影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/追星影视.py
+
+💎金牌影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/金牌影视.py
+
+💎锦鲤短剧┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/锦鲤短剧.py
+
+💎零度影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/零度影视.py
+
+💎build_local┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/build_local.py
+
+💎copy_xbpq┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/copy_xbpq.py
+
+💎fty┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/fty.py
+
+💎hebing┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/hebing.py
+
+💎tvbox┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/tvbox.py
+
+💎xiao┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/xiao.py
+
+💎getsearchtxt┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py
+
+💎getsearchtxt┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py
+
+💎cctv┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/cctv.py
+
+💎czspp2┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/czspp2.py
+
+💎py_ysdq┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_ysdq.py
+
+💎py_yszx┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_yszx.py
+
+💎pydouyu┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/pydouyu.py
+
+💎pylibvio┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/pylibvio.py
+
+💎qie┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/qie.py
 
 💎007chigua┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/007chigua.py
@@ -1725,27 +1971,6 @@ https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690
 💎麻豆社┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/麻豆社.py
 
-💎cctv┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/cctv.py
-
-💎czspp2┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/czspp2.py
-
-💎py_ysdq┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_ysdq.py
-
-💎py_yszx┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_yszx.py
-
-💎pydouyu┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/pydouyu.py
-
-💎pylibvio┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/pylibvio.py
-
-💎qie┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/qie.py
-
 💎6v┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/6v.py
 
@@ -1784,15 +2009,6 @@ https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690
 
 💎金牌影视┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/金牌影视.py
-
-💎py_jrskbs┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_jrskbs.py
-
-💎py_qie┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_qie.py
-
-💎py_yytv┃[CAT]
-https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_yytv.py
 
 💎py_3qu┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_3qu.py
@@ -1890,233 +2106,95 @@ https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690
 💎py_xigua┃[CAT]
 https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_xigua.py
 
-💎BLZB┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/BLZB.py
+💎py_jrskbs┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_jrskbs.py
 
-💎Czsapp┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Czsapp.py
+💎py_qie┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_qie.py
 
-💎Didahd┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Didahd.py
-
-💎GZYS┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/GZYS.py
-
-💎ITalkBBTV┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ITalkBBTV.py
-
-💎Ncat┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/Ncat.py
-
-💎OleLive┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/OleLive.py
-
-💎R星精选┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/R星精选.py
-
-💎SZYS┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/SZYS.py
-
-💎TVB云播┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/TVB云播.py
-
-💎WLZB┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.py
-
-💎XYDJ┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
-
-💎jsdb┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/jsdb.py
-
-💎libvio┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/libvio.py
-
-💎ts7v┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ts7v.py
-
-💎世界听书┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
-
-💎久久瑟瑟┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/久久瑟瑟.py
-
-💎剧王短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/剧王短剧.py
-
-💎华数┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华数.py
-
-💎华谊影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/华谊影视.py
-
-💎咪咕AI┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/咪咕AI.py
-
-💎哔哩直播┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩直播.py
-
-💎小钢炮┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/小钢炮.py
-
-💎星芽短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/星芽短剧.py
-
-💎柚子短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/柚子短剧.py
-
-💎橙子短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙子短剧.py
-
-💎橙果短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/橙果短剧.py
-
-💎爱听音乐┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱听音乐.py
-
-💎红果短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/红果短剧.py
-
-💎网络直播┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/网络直播.py
-
-💎芒果AI┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/芒果AI.py
-
-💎西瓜短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/西瓜短剧.py
-
-💎超短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/超短剧.py
-
-💎野果短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/野果短剧.py
-
-💎闪雷┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/闪雷.py
-
-💎getsearchtxt┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py
-
-💎build_local┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/build_local.py
-
-💎copy_xbpq┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/copy_xbpq.py
-
-💎fty┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/fty.py
-
-💎hebing┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/hebing.py
-
-💎tvbox┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/tvbox.py
-
-💎xiao┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/xiao.py
-
-💎getsearchtxt┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py
-
-💎APPV2┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/APPV2.py
-
-💎BLZB┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/BLZB.py
-
-💎GZYS┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/GZYS.py
-
-💎SZYS┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/SZYS.py
-
-💎WLZB┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.py
-
-💎XYDJ┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
-
-💎世界听书┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
-
-💎优酷视频┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/优酷视频.py
-
-💎偷乐短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/偷乐短剧.py
-
-💎光速影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/光速影视.py
-
-💎剧王短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/剧王短剧.py
-
-💎哔哩直播┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩直播.py
-
-💎哔哩视频┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/哔哩视频.py
-
-💎嗨皮影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/嗨皮影视.py
-
-💎想看影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/想看影视.py
-
-💎星芽短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/星芽短剧.py
-
-💎河马短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/河马短剧.py
-
-💎火车影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/火车影视.py
-
-💎爱听音乐┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱听音乐.py
-
-💎爱奇艺┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱奇艺.py
-
-💎爱看短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/爱看短剧.py
-
-💎猎手影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/猎手影视.py
-
-💎甜圈短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/甜圈短剧.py
-
-💎红果短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/红果短剧.py
-
-💎网络直播┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/网络直播.py
-
-💎美帕影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/美帕影视.py
-
-💎腾讯视频┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/腾讯视频.py
-
-💎芒果视频┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/芒果视频.py
-
-💎追星影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/追星影视.py
-
-💎金牌影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/金牌影视.py
-
-💎锦鲤短剧┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/锦鲤短剧.py
-
-💎零度影视┃[QIST]
-https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/零度影视.py
+💎py_yytv┃[CAT]
+https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/a201c9690267c1ab4e3f65d5a1fca80662438fa0/TVBOX/PY/py_yytv.py
 
 [二月红接口] 🍀┃非凡┃资源
 http://ffzy5.tv/api.php/provide/vod
+
+[宝盒接口] 极速┃零一
+https://ww96.taiee.xyz/api.php/provide/vod
+
+[宝盒接口] 金鹰┃资源
+https://jyzyapi.com/provide/vod
+
+[宝盒接口] 光速┃资源
+https://api.guangsuapi.com/api.php/provide/vod
+
+[宝盒接口] 速播┃资源
+https://subocj.com/api.php/provide/vod
+
+[宝盒接口] 豪华┃资源
+https://hhzyapi.com/api.php/provide/vod
+
+[宝盒接口] 极速┃资源
+https://jszyapi.com/api.php/provide/vod
+
+[宝盒接口] 360┃资源
+https://360zy.com/api.php/provide/vod
+
+[宝盒接口] 天涯┃影视
+https://tyyszyapi.com/api.php/provide/vod
+
+[宝盒接口] 第一┃资源
+https://caiji.diyizy.net/api.php/provide/vod
+
+[宝盒接口] 百度┃资源
+https://api.apibdzy.com/api.php/provide/vod
+
+[宝盒接口] 暴风┃镜像
+https://bfzy2.tv/api.php/provide/vod
+
+[宝盒接口] 麒麟┃影音
+https://www.qlys.cc/api.php/provide/vod
+
+[宝盒接口] 儿童📚启蒙
+https://gh-proxy.com/https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
+
+[宝盒接口] 优质┃采集
+https://api.yyzy-tv.vip/inc/apijson.php
+
+[宝盒接口] 虎牙┃资源
+https://huyazy.net/api.php/provide/vod
+
+[宝盒接口] U酷┃资源
+https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8
+
+[宝盒接口] 量子┃二号
+https://lzizy8.com/api.php/provide/vod
+
+[宝盒接口] 巨量┃资源
+http://caiji.jjzyapi.com/api.php/provide/vod
+
+[宝盒接口] 极速┃二号
+http://www.jisuziyuan.com/api.php/provide/vod
+
+[宝盒接口] 厂长┃二号
+https://api.changzhang.tv/api.php/provide/vod
+
+[宝盒接口] 天堂┃弹幕
+http://dyttzy5.tv/api.php/provide/vod
+
+[宝盒接口] DD┃资源
+https://dd.jzcbed.xyz/api.php/provide/vod
+
+[宝盒接口] HG┃资源
+https://hong.hgyx.vip/api.php/provide/vod
+
+[宝盒接口] 天天┃影视
+http://www.zitv.cc/api.php/provide/vod
+
+[宝盒接口] 旺旺┃二号
+https://api.wsyzy.net/api.php/provide/vod
+
+[宝盒接口] 闪电┃二号
+https://shandianzy.com/api.php/provide/vod
 
 [荐片] 🦚量子┃采集
 https://cj.lziapi.com/api.php/provide/vod/at/xml
@@ -2175,23 +2253,11 @@ https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
 [金鹰] 🐻黑狐┃影视
 https://catbox.n13.club/t4/heihu.php
 
-[金鹰] 🔰金鹰┃影视
-https://jyzyapi.com/provide/vod
-
-[金鹰] 🔥️火狐┃秒播
-https://hhzyapi.com/api.php/provide/vod
-
 [金鹰] 🍎高清┃2K
 https://api.1080zyku.com/inc/apijson.php
 
 [金鹰] 🐂红牛┃采集
 https://www.hongniuzy2.com/api.php/provide/vod
-
-[金鹰] 🎀极速┃采集
-https://jszyapi.com/api.php/provide/vod
-
-[金鹰] 🍚玛丽┃秒播
-https://360zy.com/api.php/provide/vod
 
 [金鹰] 🥣爱坤┃影视
 https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json
@@ -2426,9 +2492,6 @@ https://api.ukuapi.com/api.php/provide/vod
 
 [vv] 影视 • 建安
 http://154.219.117.232:9981/jacloudapi.php/provide/vod
-
-[vv] 百度
-https://api.apibdzy.com/api.php/provide/vod
 
 [vv] 影视 • 巨量
 https://api.juliang.live/api/provide/vod
@@ -2691,17 +2754,11 @@ https://gh-proxy.com/https://git.yylx.win/https://raw.githubusercontent.com/fant
 [https://www.ls660.com/TV/feimao.json] 🏀┃体育┃直播
 https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js
 
-[https://www.ls660.com/TV/feimao.json] 📚┃儿童┃启蒙
-https://gh-proxy.com/https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
-
 [tvbox放飞] ️天堂┃采集
 http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8
 
 [tvbox放飞] 闪电资源(切)
 http://sdzyapi.com/api.php/provide/vod
-
-[tvbox放飞] 光速资源(切)
-https://api.guangsuapi.com/api.php/provide/vod
 
 [tvbox放飞] 新浪资源(切)
 http://api.xinlangapi.com/xinlangapi.php/provide/vod
@@ -2771,9 +2828,6 @@ https://subocaiji.com/api.php/provide/vod/from/subyun/at/json
 
 [我的] 索尼-闪电
 https://xsd.sdzyapi.com/api.php/provide/vod
-
-[我的] 天涯API
-https://tyyszyapi.com/api.php/provide/vod
 
 [我的] 天涯资源
 https://tyyszy.com/api.php/provide/vod
@@ -2879,9 +2933,6 @@ https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py
 
 [直播] 👖裤佬丨七星丨短剧
 https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py
-
-[直播] 👖裤佬丨采集
-https://api.wsyzy.net/api.php/provide/vod
 
 [直播] 咕噜映画 | APP
 https://fastlink.cokey.xyz/f/oPJvI9/Appfox.min.js

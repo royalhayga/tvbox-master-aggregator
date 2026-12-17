@@ -236,6 +236,7 @@
 @@||api.12321app.com^
 @@||api.apilyzy.com^
 @@||api.btstu.cn^
+@@||api.changzhang.tv^
 @@||api.ckflv.cn^
 @@||api.cnmcom.com^
 @@||api.cztvapp.com^
@@ -263,6 +264,7 @@
 @@||api.wpsseo.cn^
 @@||api.yikanapi.com^
 @@||api.ylzy1.com^
+@@||api.yyzy-tv.vip^
 @@||api.yzzy-api.com^
 @@||api.zeqaht.com^
 @@||api.ztcgi.com^
@@ -347,6 +349,7 @@
 @@||bfzyapi.com^
 @@||bh3009.top^
 @@||bh432.sbs^
+@@||bhapp.top^
 @@||bhdm4.cc^
 @@||bi71t5.cn^
 @@||bind.315999.xyz^
@@ -382,6 +385,8 @@
 @@||c8w2ov7u5wg2z1o8p21c.aliyuncs.click^
 @@||c98db5952cb54b358365984178fb898a.msvdn.net^
 @@||c9z7j.top^
+@@||caiji.diyizy.net^
+@@||caiji.jjzyapi.com^
 @@||caiji.kczyapi.com^
 @@||caiji.kuaichezy.org^
 @@||caiji.naichaapi.com^
@@ -526,6 +531,7 @@
 @@||dbzy.tv^
 @@||dbzy5.com^
 @@||dcmovie.top^
+@@||dd.jzcbed.xyz^
 @@||dd520.cc^
 @@||ddapi.cc^
 @@||ddec.com.cn^
@@ -565,7 +571,6 @@
 @@||dmxq39.com^
 @@||dns.watch^
 @@||dnvod.org^
-@@||dogpan.com^
 @@||domain.com^
 @@||donmedia.bonus-tv.ru^
 @@||dood.la^
@@ -599,6 +604,7 @@
 @@||dys18.com^
 @@||dytt-tupian.com^
 @@||dyttzy.tv^
+@@||dyttzy5.tv^
 @@||dyttzyapi.com^
 @@||dyx00.com^
 @@||dyxz.tv^
@@ -615,6 +621,7 @@
 @@||edge.essastream.com^
 @@||edge.fastpublish.me^
 @@||edge.medcom.id^
+@@||edge.taksimbilisim.com^
 @@||edge01.cdn.omxx.net^
 @@||edge11.vedge.infomaniak.com^
 @@||edge20.vedge.infomaniak.com^
@@ -648,6 +655,7 @@
 @@||eyabc.cn^
 @@||f5842579ff984c1c98d63b8d789673eb.msvdn.net^
 @@||fagmn.com^
+@@||fanqe.cc^
 @@||fansg.cc^
 @@||fantuansjz.com^
 @@||fastlink.cokey.xyz^
@@ -756,7 +764,6 @@
 @@||gimytv.com^
 @@||git.yylx.win^
 @@||gitcafe.net^
-@@||gitee.cn^
 @@||github.ednovas.xyz^
 @@||gitlink.org.cn^
 @@||global.apirun.xn--vsqw5hh18a8vw.com^
@@ -860,6 +867,7 @@
 @@||ho7k.com^
 @@||hoho.tv^
 @@||home.amucn.net^
+@@||hong.hgyx.vip^
 @@||hongguodj.cc^
 @@||honghuli.com^
 @@||hongjiuchang.com^
@@ -894,6 +902,7 @@
 @@||huosuzy.com^
 @@||huyaapi.com^
 @@||huyazy.com^
+@@||huyazy.net^
 @@||hwapi.yntv.net^
 @@||hws.com^
 @@||hzhcbkj.cn^
@@ -1266,6 +1275,7 @@
 @@||lziapi.com^
 @@||lzipic.com^
 @@||lzizy1.com^
+@@||lzizy8.com^
 @@||lzlukvca.cc^
 @@||lzytv.cfd^
 @@||lzzyimg.com^
@@ -1397,6 +1407,7 @@
 @@||mygzycj.com^
 @@||mys.homes^
 @@||mytv.cdn.loc.cc^
+@@||mzrjk.top^
 @@||n-5-2.eu.cdn-redge.media^
 @@||n2d4z.top^
 @@||naifei.im^
@@ -1474,7 +1485,6 @@
 @@||olevod.link^
 @@||omeitv.com^
 @@||onepage.czl.net^
-@@||oo.sduc.site^
 @@||op-group1-swiftservehd-1.dens.tv^
 @@||op.cdloop.eu^
 @@||op.ysdqjs.cn^
@@ -1755,6 +1765,7 @@
 @@||srs.iyb983.cn^
 @@||srspsn.live^
 @@||srspsn2.live^
+@@||ss.trgfd.cn^
 @@||ss2.tvrdomi.com^
 @@||sscsott.com^
 @@||ssfm.siar.us^
@@ -2057,6 +2068,7 @@
 @@||wsyzy.net^
 @@||wsyzy.top^
 @@||wsyzy.vip^
+@@||wu5mv.com^
 @@||wujinapi.cc^
 @@||wujinapi.com^
 @@||wujinapi.me^
@@ -2072,7 +2084,6 @@
 @@||www.0759ks.com^
 @@||www.1000007.com^
 @@||www.1234y.cc^
-@@||www.12377.cn^
 @@||www.1920lgzy.top^
 @@||www.2xiaopan.top^
 @@||www.2xiaozhan.top^
@@ -2348,6 +2359,7 @@
 @@||www.mpanso.com^
 @@||www.msjtv.com^
 @@||www.mtyy6.com^
+@@||www.mtyy7.com^
 @@||www.muguatva.com^
 @@||www.muou.asia^
 @@||www.muou.site^
@@ -2380,7 +2392,6 @@
 @@||www.omo1.cc^
 @@||www.omo2.cc^
 @@||www.omo3.cc^
-@@||www.openatom.org^
 @@||www.pangujiexi.cc^
 @@||www.panhuajuan.cc^
 @@||www.pg8090.com^
@@ -2419,7 +2430,6 @@
 @@||www.shwopu.com^
 @@||www.siren93.com^
 @@||www.sitanfu.net^
-@@||www.sizhengxt.com^
 @@||www.skymp4.com^
 @@||www.sohumama.com^
 @@||www.sotvla.cc^
@@ -2439,6 +2449,7 @@
 @@||www.szhsjsj.com^
 @@||www.taijuo.com^
 @@||www.tangrenjie.one^
+@@||www.tangsan.fun^
 @@||www.taoju.tv^
 @@||www.taoju3.com^
 @@||www.tdgo.shop^
@@ -2520,6 +2531,7 @@
 @@||www.zhjlks.com^
 @@||www.zhuiju.us^
 @@||www.zhushifu.cn^
+@@||www.zitv.cc^
 @@||www.zjcvod.com^
 @@||www.zjgydsj.com^
 @@||www.zmp4.com^
@@ -2674,7 +2686,6 @@
 @@||yinsd1.sbs^
 @@||yiqiys.com^
 @@||yitingshu.com^
-@@||yiyongji.page.gd^
 @@||yj1211.work^
 @@||yjzy.me^
 @@||yk.shaozeyy.com^
@@ -2744,6 +2755,7 @@
 @@||zhuiju666.com^
 @@||zhuiying3.cc^
 @@||zhuiying8.cc^
+@@||zhuiyingmiao2.com^
 @@||zilitv64.cfd^
 @@||zimuku.org^
 @@||zip0.com^
