@@ -3,6 +3,17 @@
   "wallpaper": "https://bing.img.run/1920x1080.php",
   "sites": [
     {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+    },
+    {
       "key": "AppV7 | 小黄人",
       "name": "💥黄人┃秒播💥",
       "type": 3,
@@ -54,6 +65,17 @@
       "filterable": 0
     },
     {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+    },
+    {
       "key": "AppV7 | 小黄人",
       "name": "💥黄人┃秒播💥",
       "type": 3,
@@ -92,6 +114,17 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 1
+    },
+    {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
     },
     {
       "key": "AppV7 | 小黄人",
@@ -143,6 +176,17 @@
       }
     },
     {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+    },
+    {
       "key": "AppV7 | 小黄人",
       "name": "💥黄人┃秒播💥",
       "type": 3,
@@ -162,6 +206,17 @@
       "api": "csp_WebDAVGuard",
       "searchable": 1,
       "changeable": 0
+    },
+    {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
     },
     {
       "key": "AppV7 | 小黄人",
@@ -1268,6 +1323,17 @@
       "name": "嘿嘿 | 采集",
       "type": 1,
       "api": "https://api.heiapi.cc/api.php/provide/vod/"
+    },
+    {
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261218】🐮",
+      "type": 3,
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
     },
     {
       "key": "AppV7 | 小黄人",

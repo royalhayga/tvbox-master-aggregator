@@ -341,7 +341,6 @@
 @@||bdys.me^
 @@||bdys01.com^
 @@||beddysongs.com^
-@@||bellnewyork.org^
 @@||belwfufv.cc^
 @@||bfapi.cyou^
 @@||bfvp26.com^
@@ -369,6 +368,7 @@
 @@||bt.cn^
 @@||bt.muxia.fun^
 @@||btb.j00r.us^
+@@||btgoogle.com^
 @@||btjg.net^
 @@||bttwoo.com^
 @@||bwind.fr.to^
@@ -1041,6 +1041,7 @@
 @@||jundie.top^
 @@||juok3.top^
 @@||juxiafan.com^
+@@||juxiaoman.com^
 @@||juyongjiu.com^
 @@||jvnmtr.cn^
 @@||jvx.i3ubxvj.com^
@@ -1412,6 +1413,7 @@
 @@||mys.homes^
 @@||mytv.cdn.loc.cc^
 @@||mzrjk.top^
+@@||n-5-1.eu.cdn-redge.media^
 @@||n-5-2.eu.cdn-redge.media^
 @@||n2d4z.top^
 @@||naifei.im^
@@ -2156,7 +2158,6 @@
 @@||www.ast.tv^
 @@||www.bahaoys.com^
 @@||www.baidukuaiy.top^
-@@||www.bdflixs.com^
 @@||www.bdys03.com^
 @@||www.beritasatu.com^
 @@||www.bgdvd.cc^
