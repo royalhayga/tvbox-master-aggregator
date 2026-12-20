@@ -1,4 +1,4 @@
-# 2026-12-19 07:27:56
+# 2026-12-20 07:36:44
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2007,6 +2007,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/零度
 💎getsearchtxt┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py
 
+💎36直播┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/36直播.py
+
 💎BLZB┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/BLZB.py
 
@@ -2124,84 +2127,6 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsea
 [二月红接口] 🍀┃非凡┃资源
 http://ffzy5.tv/api.php/provide/vod
 
-[宝盒接口] 极速┃零一
-https://ww96.taiee.xyz/api.php/provide/vod
-
-[宝盒接口] 金鹰┃资源
-https://jyzyapi.com/provide/vod
-
-[宝盒接口] 光速┃资源
-https://api.guangsuapi.com/api.php/provide/vod
-
-[宝盒接口] 速播┃资源
-https://subocj.com/api.php/provide/vod
-
-[宝盒接口] 豪华┃资源
-https://hhzyapi.com/api.php/provide/vod
-
-[宝盒接口] 极速┃资源
-https://jszyapi.com/api.php/provide/vod
-
-[宝盒接口] 360┃资源
-https://360zy.com/api.php/provide/vod
-
-[宝盒接口] 天涯┃影视
-https://tyyszyapi.com/api.php/provide/vod
-
-[宝盒接口] 第一┃资源
-https://caiji.diyizy.net/api.php/provide/vod
-
-[宝盒接口] 百度┃资源
-https://api.apibdzy.com/api.php/provide/vod
-
-[宝盒接口] 暴风┃镜像
-https://bfzy2.tv/api.php/provide/vod
-
-[宝盒接口] 麒麟┃影音
-https://www.qlys.cc/api.php/provide/vod
-
-[宝盒接口] 儿童📚启蒙
-https://gh-proxy.com/https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
-
-[宝盒接口] 优质┃采集
-https://api.yyzy-tv.vip/inc/apijson.php
-
-[宝盒接口] 虎牙┃资源
-https://huyazy.net/api.php/provide/vod
-
-[宝盒接口] U酷┃资源
-https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8
-
-[宝盒接口] 量子┃二号
-https://lzizy8.com/api.php/provide/vod
-
-[宝盒接口] 巨量┃资源
-http://caiji.jjzyapi.com/api.php/provide/vod
-
-[宝盒接口] 极速┃二号
-http://www.jisuziyuan.com/api.php/provide/vod
-
-[宝盒接口] 厂长┃二号
-https://api.changzhang.tv/api.php/provide/vod
-
-[宝盒接口] 天堂┃弹幕
-http://dyttzy5.tv/api.php/provide/vod
-
-[宝盒接口] DD┃资源
-https://dd.jzcbed.xyz/api.php/provide/vod
-
-[宝盒接口] HG┃资源
-https://hong.hgyx.vip/api.php/provide/vod
-
-[宝盒接口] 天天┃影视
-http://www.zitv.cc/api.php/provide/vod
-
-[宝盒接口] 旺旺┃二号
-https://api.wsyzy.net/api.php/provide/vod
-
-[宝盒接口] 闪电┃二号
-https://shandianzy.com/api.php/provide/vod
-
 [荐片] 🦚量子┃采集
 https://cj.lziapi.com/api.php/provide/vod/at/xml
 
@@ -2255,6 +2180,84 @@ https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
 
 [软件] 去看吧｜动漫
 https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
+
+[xn--6orr3pi6g9uu] 极速┃零一
+https://ww96.taiee.xyz/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 金鹰┃资源
+https://jyzyapi.com/provide/vod
+
+[xn--6orr3pi6g9uu] 光速┃资源
+https://api.guangsuapi.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 速播┃资源
+https://subocj.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 豪华┃资源
+https://hhzyapi.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 极速┃资源
+https://jszyapi.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 360┃资源
+https://360zy.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 天涯┃影视
+https://tyyszyapi.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 第一┃资源
+https://caiji.diyizy.net/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 百度┃资源
+https://api.apibdzy.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 暴风┃镜像
+https://bfzy2.tv/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 麒麟┃影音
+https://www.qlys.cc/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 儿童📚启蒙
+https://gh-proxy.com/https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
+
+[xn--6orr3pi6g9uu] 优质┃采集
+https://api.yyzy-tv.vip/inc/apijson.php
+
+[xn--6orr3pi6g9uu] 虎牙┃资源
+https://huyazy.net/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] U酷┃资源
+https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8
+
+[xn--6orr3pi6g9uu] 量子┃二号
+https://lzizy8.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 巨量┃资源
+http://caiji.jjzyapi.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 极速┃二号
+http://www.jisuziyuan.com/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 厂长┃二号
+https://api.changzhang.tv/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 天堂┃弹幕
+http://dyttzy5.tv/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] DD┃资源
+https://dd.jzcbed.xyz/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] HG┃资源
+https://hong.hgyx.vip/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 天天┃影视
+http://www.zitv.cc/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 旺旺┃二号
+https://api.wsyzy.net/api.php/provide/vod
+
+[xn--6orr3pi6g9uu] 闪电┃二号
+https://shandianzy.com/api.php/provide/vod
 
 [金鹰] 🐻黑狐┃影视
 https://catbox.n13.club/t4/heihu.php
@@ -2479,7 +2482,7 @@ https://haiwaikan.com/api.php/provide/vod
 https://gh-proxy.com/https://ghp.ci/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
 
 [vv] 影视 • 电影天堂
-http://caiji.dyttzyapi.com/api.php/provide/vod
+https://api.dyttcj.com/api.php/provide/vod
 
 [vv] 影视 • 星光4K[直连]
 https://xkykmovie.com/api/maccms
@@ -2487,17 +2490,26 @@ https://xkykmovie.com/api/maccms
 [vv] 影视 • 天涯
 http://tyyszy.com/api.php/provide/vod
 
+[vv] 影视 • 量子[直连]
+https://lzzyapi.com/api.php/provide/vod
+
 [vv] 影视 • 非凡[直连]
 http://ffzy.tv/api.php/provide/vod
 
 [vv] 影视 • 索尼[直连]
-https://suoniapi.com/api.php/provide/vod/at/xml
+https://suonizy.com/api.php/provide/vod/at/xml
 
 [vv] 影视 • 尤酷[直连]
-https://api.ukuapi.com/api.php/provide/vod
+https://api.ukuapi88.com/api.php/provide/vod
 
 [vv] 影视 • 建安
 http://154.219.117.232:9981/jacloudapi.php/provide/vod
+
+[vv] 影视 • 率率[直连]
+https://suonizy.com/api.php/provide/vod
+
+[vv] 影视 • 暴風[直连]
+https://apibfzy.com/api.php/provide/vod
 
 [vv] 影视 • 巨量
 https://api.juliang.live/api/provide/vod
@@ -2760,6 +2772,12 @@ https://gh-proxy.com/https://git.yylx.win/https://raw.githubusercontent.com/fant
 [https://www.ls660.com/TV/feimao.json] 🏀┃体育┃直播
 https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js
 
+[tvbox放飞] 影视 | 电影天堂
+http://caiji.dyttzyapi.com/api.php/provide/vod
+
+[tvbox放飞] 影视 | 索尼[直连]
+https://suoniapi.com/api.php/provide/vod/at/xml
+
 [tvbox放飞] ️天堂┃采集
 http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8
 
@@ -3011,9 +3029,6 @@ https://api.niuniuzy.me/api.php/provide/vod
 
 [123] C K 资源
 https://api.xinlangapi.com/xinlangapi.php/provide/vod
-
-[123] 樱花资源
-https://api.ukuapi88.com/api.php/provide/vod
 
 [123] 速播资源
 https://subocaiji.com/api.php/provide/vod
