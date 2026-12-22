@@ -539,6 +539,7 @@ dd520.cc
 ddapi.cc
 ddec.com.cn
 ddmf.net
+dduotv.com
 dduotv01.top
 ddwb8.best
 ddys.info
@@ -1750,7 +1751,6 @@ sk100.tv
 skr.cc
 skr.skr1.cc
 skr2.cc
-skykb.com
 slapibf.com
 slave-jscnshijietv.baron.com.cn
 slink.ltd
@@ -1825,6 +1825,7 @@ streaming.canal-i.com
 streaming.eforie.city
 streaming.icndigital.com
 streaming.najah.edu
+streaming.onnethn.com
 streaming.televizor-24-tochka.ru
 streamlive.livebox.co.in
 streams.tangotv.in
@@ -1916,7 +1917,6 @@ tvbox.vip
 tvfile.jyrmt.cn
 tvmvip.com
 tvn3.chowdhury-shaheb.com
-tvpanpan.site
 tvpnlogopeu.samsungcloud.tv
 tvr-info.lg.mncdn.com
 tvriyv.shanekids.com
@@ -2247,7 +2247,6 @@ www.eurotv.gr
 www.fangsendq.com
 www.feisuzy.com
 www.feitu.tv
-www.fmcf.fun
 www.foodieguide.com
 www.freeok.vip
 www.freetv.top
@@ -2366,7 +2365,6 @@ www.miniku.cc
 www.mjf2020.com
 www.mjgss.com
 www.mjtechinstall.com
-www.mmpanpan.site
 www.mochadj.com
 www.modiandy.com
 www.mongolsat.mn
