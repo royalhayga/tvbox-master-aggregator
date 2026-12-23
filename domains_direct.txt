@@ -575,7 +575,6 @@ dmhyy.com
 dmxq39.com
 dns.watch
 dnvod.org
-dogpan.com
 domain.com
 dongpian9.com
 donmedia.bonus-tv.ru
@@ -628,7 +627,6 @@ edge.essastream.com
 edge.fastpublish.me
 edge.medcom.id
 edge.taksimbilisim.com
-edge01.cdn.omxx.net
 edge02.cdn.omxx.net
 edge11.vedge.infomaniak.com
 edge20.vedge.infomaniak.com
@@ -727,7 +725,6 @@ freejson.xyz
 freem3u.xyz
 freeok88.com
 freepik.com
-fs.uplink.kz
 fs708.com
 fta.ektv.in
 fufxtyc.bytebwq.com
@@ -773,7 +770,6 @@ gimytv.co
 gimytv.com
 git.yylx.win
 gitcafe.net
-gitee.cn
 github.ednovas.xyz
 gitlink.org.cn
 global.apirun.xn--vsqw5hh18a8vw.com
@@ -1241,6 +1237,7 @@ live77cdn2.antenaplay.ro
 livea2cnn.digicom.al
 liveingesta318.cdnmedia.tv
 livelegitpro.in
+liveout.btzx.com.cn
 liveplus.lzr.com.cn
 livestream-bt.nmtv.cn
 livestream.a3sv.ro
@@ -1513,6 +1510,7 @@ owo4.cc
 owoav.com
 owodz.com
 ozzez.com
+p14.usnlive.com
 p2100.net
 paishexianchang.site
 pan.29o.cn
@@ -1944,6 +1942,7 @@ up.mediy.cn
 upfuhn.com
 us.ci
 us.kg
+usnewson.com
 utv1.hqtvzb.com
 uu-cms.com
 uulook.top
@@ -2099,7 +2098,6 @@ www.03yy.co
 www.0759ks.com
 www.1000007.com
 www.1234y.cc
-www.12377.cn
 www.1920lgzy.top
 www.2xiaopan.top
 www.2xiaozhan.top
@@ -2406,7 +2404,6 @@ www.omnys.com
 www.omo1.cc
 www.omo2.cc
 www.omo3.cc
-www.openatom.org
 www.pangujiexi.cc
 www.panhuajuan.cc
 www.pg8090.com
@@ -2445,7 +2442,6 @@ www.shhuiru.com
 www.shwopu.com
 www.siren93.com
 www.sitanfu.net
-www.sizhengxt.com
 www.skymp4.com
 www.sohumama.com
 www.sotvla.cc
@@ -2702,7 +2698,6 @@ yingzi.ee
 yinsd1.sbs
 yiqiys.com
 yitingshu.com
-yiyongji.page.gd
 yj1211.work
 yjzy.me
 yk.shaozeyy.com
