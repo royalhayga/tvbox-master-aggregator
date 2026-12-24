@@ -1,4 +1,4 @@
-# 2026-12-23 08:19:48
+# 2026-12-24 08:18:35
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2469,18 +2469,6 @@ https://gh-proxy.com/https://gh-proxy.org/https://raw.github.com/tly824/hipy-ser
 [5] 点播源
 http://www.xyba.cn/api.php/provide/vod/at/xml
 
-[我] 荐片P2P
-https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js
-
-[我] IK
-https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8
-
-[我] 海外看(墙外)
-https://haiwaikan.com/api.php/provide/vod
-
-[我] 儿童┃启蒙
-https://gh-proxy.com/https://ghp.ci/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
-
 [vv] 影视 • 电影天堂
 https://api.dyttcj.com/api.php/provide/vod
 
@@ -2741,6 +2729,9 @@ https://ikunzyapi.com/api.php/provide/vod
 
 [apple] 卧龙资源
 https://collect.wolongzy.cc/api.php/provide/vod
+
+[apple] 💥丨爱看2k丨微广
+https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8
 
 [apple] 🎀光速┃采集
 http://api.guangsuapi.com/api.php/provide/vod
