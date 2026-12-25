@@ -1,4 +1,4 @@
-# 2026-12-24 08:18:35
+# 2026-12-25 08:34:53
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2220,45 +2220,6 @@ https://suoniapi.com/api.php/provide/vod
 [荐片] 🦚360┃采集
 https://360zy.com/api.php/provide/vod?
 
-[my interface] 微信小程序搜【淘软件】获取最新接口
-http://124.223.214.31:8/api/lib/drpy2.min.js
-
-[软件] 腾腾｜视频
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 酷酷｜视频
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 果果｜视频
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 奇奇｜视频
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 星芽｜短剧
-https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py
-
-[软件] 剧王｜短剧
-https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py
-
-[软件] 采集｜合集
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] A1｜动漫
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] NT｜动漫
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 花子｜动漫
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 路漫漫｜动漫
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
-[软件] 去看吧｜动漫
-https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js
-
 [金鹰] 🐻黑狐┃影视
 https://catbox.n13.club/t4/heihu.php
 
@@ -2351,9 +2312,6 @@ https://so.yinpai.xyz/api.php?type=mobile
 
 [2] 迅雷┃网盘搜索
 https://so.yinpai.xyz/api.php?type=xunlei
-
-[【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】] 接口已经更新【api.starlink.fan】
-http://124.223.214.31:16/api/lib/drpy2.min.js
 
 [5] 钛金影视
 https://gh-proxy.com/https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/lib/drpy2.min.js
@@ -2760,6 +2718,12 @@ https://gh-proxy.com/https://git.yylx.win/https://raw.githubusercontent.com/fant
 [1] 📚儿童┃启蒙
 https://gh-proxy.com/https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js
 
+[https://www.ls660.com/TV/feimao.json] 🎀️┃星牙┃短剧
+https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py
+
+[https://www.ls660.com/TV/feimao.json] 📺┃剧王┃短剧
+https://gh-proxy.com/https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py
+
 [https://www.ls660.com/TV/feimao.json] 🏀┃体育┃直播
 https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js
 
@@ -3014,15 +2978,6 @@ https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/m
 
 [直播] 🍊柚子资源
 https://api.yzzy-api.com/inc/api.php
-
-[123] 牛牛资源
-https://api.niuniuzy.me/api.php/provide/vod
-
-[123] C K 资源
-https://api.xinlangapi.com/xinlangapi.php/provide/vod
-
-[123] 速播资源
-https://subocaiji.com/api.php/provide/vod
 
 [noimank] 💥豆瓣
 https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js
