@@ -106,6 +106,7 @@
 662688.xyz
 66686.xyz
 66dpw.vip
+69c8e7fb.wurl.com
 6a7nnf7.com
 6qj9trdku.cdsa3az.com
 6vv.app
@@ -253,6 +254,7 @@ api.juliang.live
 api.ldjx.cc
 api.leduotv.com
 api.maoyanapi.top
+api.nbyjson.top
 api.nguonphim.tv
 api.sszyapi.com
 api.tiankongapi.com
@@ -851,7 +853,6 @@ hlj.fun
 hls-gateway.vpstv.net
 hls-qhmh.lanzhousobey.cn
 hls.afintl.com
-hls.dabangasudan.org
 hls.gstv.com.cn
 hls.livecdn.io
 hls.newworldtv.com
@@ -941,7 +942,6 @@ iomycdn.com
 ios.hgyx.vip
 iptv.666230.xyz
 iptv.707626.xyz
-iptv.bitred.cl
 iptv.catvod.com
 iptv.cqshushu.com
 iptv.huuc.edu.cn
@@ -971,6 +971,7 @@ jdys.art
 jdzsm.cn
 je40u.cdnedge.live
 jennyhow.com
+jf.hxx2023.cc
 jg-cgdj.yvyjdhr.com
 jhs7.makeup
 jiabaide.cn
@@ -1111,7 +1112,6 @@ kuailezhuiju2.com
 kudianzy.com
 kuhh4jo.com
 kwtkbta.cdn.mangomolo.com
-kwtktv2ta.cdn.mangomolo.com
 kwvqaj.cn
 kxgav.com
 kxrj.site
@@ -1169,7 +1169,6 @@ live-news.asharq.com
 live-stream.dvb.no
 live-stream.skynewsarabia.com
 live-us1.thaimomo.com
-live.264788.xyz
 live.alarabiya.net
 live.alissahost.net
 live.artidijitalmedya.com
@@ -1227,6 +1226,7 @@ live77cdn2.antenaplay.ro
 livea2cnn.digicom.al
 liveingesta318.cdnmedia.tv
 livelegitpro.in
+livenew.bingchengxinwen.cn
 liveout.btzx.com.cn
 liveplus.lzr.com.cn
 livestream-bt.nmtv.cn
@@ -1644,6 +1644,7 @@ rqtq.mom
 rrys25.com
 rtlu.ktotezdj.cc
 rtm-player.glueapi.io
+rtmp.baku.tv
 rtvelivestream.rtve.es
 ruv.xxkk7.com
 rx.bt5v.com
@@ -1831,6 +1832,7 @@ svip.renrenmi.cc
 svip.rongxingvr.top
 svip.spchat.top
 svip.zhuiying.cyou
+svln.li
 svs.itworkscdn.net
 sxyjspsc.com
 sysu.bnmdquasi.cc
