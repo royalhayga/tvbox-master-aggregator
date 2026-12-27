@@ -86,7 +86,6 @@
 @@||5721004.xyz^
 @@||58hu.com^
 @@||5bf7b725107e5.streamlock.net^
-@@||5ddce30eb4b55.streamlock.net^
 @@||5dy6.vip^
 @@||5e73cf528f404.streamlock.net^
 @@||5f2c1b0d880e5.streamlock.net^
@@ -193,7 +192,6 @@
 @@||aliys.cn^
 @@||alloforfait.fr^
 @@||alwifaklive.info^
-@@||amchls.wns.live^
 @@||amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv^
 @@||amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv^
 @@||amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv^
@@ -297,7 +295,6 @@
 @@||app.okmedcos.com^
 @@||app.omofun1.top^
 @@||app.xifanys.com^
-@@||app1-0-0.87333.cc^
 @@||appcms.htsp4k.top^
 @@||appcms.ll4k.xyz^
 @@||appcms.tzys.xyz^
@@ -353,7 +350,6 @@
 @@||bhapp.top^
 @@||bhdm4.cc^
 @@||bi71t5.cn^
-@@||bind.315999.xyz^
 @@||bjxcxl.com^
 @@||bljiex.cc^
 @@||bloxd.io^
@@ -649,7 +645,6 @@
 @@||estrella-news-oando.amagi.tv^
 @@||eu.cc^
 @@||euvod.tv^
-@@||ev2089.zxbwv.com^
 @@||example.com^
 @@||ext.cdn.nashnet.tv^
 @@||externulls.com^
@@ -669,8 +664,6 @@
 @@||feifwp.top^
 @@||feikuai.in^
 @@||feilong123.vip^
-@@||feimao666.fun^
-@@||feimao888.fun^
 @@||feimo.fun^
 @@||feisuzyapi.com^
 @@||fenghuang.tv12.xyz^
@@ -902,6 +895,7 @@
 @@||huyazy.net^
 @@||hwapi.yntv.net^
 @@||hws.com^
+@@||hzbq8pjnoxu7ez0.wcetv.com^
 @@||hzhcbkj.cn^
 @@||hzqingshan.com^
 @@||i.guancha.cn^
@@ -939,7 +933,6 @@
 @@||informatia.streamnet.ro^
 @@||informer.rs^
 @@||iomycdn.com^
-@@||ios.hgyx.vip^
 @@||iptv.666230.xyz^
 @@||iptv.707626.xyz^
 @@||iptv.catvod.com^
@@ -1207,7 +1200,6 @@
 @@||live.topnews.co.th^
 @@||live.unutv.md^
 @@||live.visir.is^
-@@||live.wcetv.com^
 @@||live.wrencdn.in^
 @@||live.x2.co.th^
 @@||live1.1tvcrimea.ru^
@@ -1671,7 +1663,6 @@
 @@||sbnews.nexcdn.online^
 @@||sc1080.top^
 @@||sd.sduc.live^
-@@||sd.sduc.site^
 @@||sd343444.vodu.store^
 @@||sdapi.wjwyms.com^
 @@||sdgtrl.com^
@@ -1695,7 +1686,6 @@
 @@||sex8zy1.com^
 @@||sexnguon.com^
 @@||shahid.mbc.net^
-@@||shandian.blog^
 @@||shandianpic.vip^
 @@||shandianzy.com^
 @@||shangbanke.shop^
@@ -2246,6 +2236,7 @@
 @@||www.hanjukankan.com^
 @@||www.hanjutu.com^
 @@||www.hanjuzy.com^
+@@||www.hao6v.org^
 @@||www.hdmoli.com^
 @@||www.hdmoli.pro^
 @@||www.hdsgt.com^
@@ -2281,7 +2272,6 @@
 @@||www.jspxxh.com^
 @@||www.juchangtv.cc^
 @@||www.juhebd.com^
-@@||www.jumengwu.com^
 @@||www.juzong01.me^
 @@||www.k987.tv^
 @@||www.kanjux.com^
@@ -2333,7 +2323,6 @@
 @@||www.meijumi.net^
 @@||www.meijumi.xyz^
 @@||www.meijutt.net^
-@@||www.mfsp4k.top^
 @@||www.miaoys.cc^
 @@||www.midianshi.com^
 @@||www.milkidc.cn^
@@ -2342,7 +2331,6 @@
 @@||www.mjf2020.com^
 @@||www.mjgss.com^
 @@||www.mjtechinstall.com^
-@@||www.mochadj.com^
 @@||www.modiandy.com^
 @@||www.mongolsat.mn^
 @@||www.mp4ba.vip^
@@ -2517,7 +2505,6 @@
 @@||www.yyugg.com^
 @@||www.zgbdzs.com^
 @@||www.zghhjt.com^
-@@||www.zhizhenpan.fun^
 @@||www.zhjlks.com^
 @@||www.zhuiju.us^
 @@||www.zhushifu.cn^
@@ -2563,7 +2550,6 @@
 @@||xiaohys.com^
 @@||xiaojizy.live^
 @@||xiaolufx.net^
-@@||xiaomi666.fun^
 @@||xiaoqiche.shop^
 @@||xiaoxin.1080p.me^
 @@||xiaoxintv.com^
@@ -2586,7 +2572,6 @@
 @@||xiuxxxxxiu.cc^
 @@||xiwutv.com^
 @@||xkykmovie.com^
-@@||xl01.com.de^
 @@||xltupian.com^
 @@||xlys.me^
 @@||xmaomi.net^
@@ -2697,7 +2682,6 @@
 @@||ys.cxkjg.cn^
 @@||ys.ling00.cn^
 @@||ys.md214.cn^
-@@||ys.qist.top^
 @@||ys.sxtv.top^
 @@||ys.xiaoqi0.cn^
 @@||ys2046.lat^
@@ -2739,7 +2723,6 @@
 @@||zh.virtualtaboo.live^
 @@||zhaoziyuan.me^
 @@||zhenshi27.xyz^
-@@||zhizhen1.top^
 @@||zhizhewanshui.shop^
 @@||zhuiju666.com^
 @@||zhuiying3.cc^
