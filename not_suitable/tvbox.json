@@ -101,6 +101,16 @@
       "timeout": 120
     },
     {
+      "key": "fanqecms",
+      "name": "番茄┃零零",
+      "type": 3,
+      "api": "csp_AppleCms",
+      "ext": "https://fanqe.cc",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "919TY",
       "name": "🏅┆919┆体育",
       "type": 3,
@@ -569,6 +579,13 @@
       "quickSearch": 1,
       "searchable": 1,
       "filterable": 1
+    },
+    {
+      "key": "优优",
+      "name": "💯┃优优┃APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://ios.hgyx.vip|062dec75d039980e"
     },
     {
       "key": "AppDramaPingguo",
