@@ -428,7 +428,6 @@ cdn.pishow.tv
 cdn.rabta.stream
 cdn.tl86dyw.site
 cdn0-03837-liveedge0.dna.ip-only.net
-cdn07lhr.tamashaweb.com
 cdn12.178.indevs.in
 cdn15.163189.xyz
 cdn15.live-tv.cloud
@@ -1192,6 +1191,7 @@ live.kwikmotion.com
 live.metshop.top
 live.miracleonline.org
 live.mnet.mk
+live.msnetworks.net
 live.mycamtv.com
 live.nctv.top
 live.newsnation81.com
@@ -1965,7 +1965,6 @@ vgwtswi.xyz
 video.adminqt.cn
 video.ainunu.com
 video.detik.com
-video.epaper.pybtv.cn
 video.primexsports.com
 video01.brascast.com
 video01.logicahost.com.br
@@ -1997,6 +1996,7 @@ vip.yybjs.top
 vip.zykbf.com
 vip1.fhbf9.com
 vip1.slbfsl.com
+vip1.xinketongxun.fun
 vip1949.com
 vip2.fhbf9.com
 vip2.slbfsl.com
@@ -2220,6 +2220,8 @@ www.dushe7.app
 www.duzili.cc
 www.dy131.org
 www.dy9394.top
+www.dyg123.cc
+www.dyg123.net
 www.dyg22.com
 www.dyyz1.app
 www.edelholz.cn
