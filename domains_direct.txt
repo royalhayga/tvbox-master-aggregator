@@ -195,6 +195,7 @@ alloforfait.fr
 alwifaklive.info
 amchls.wns.live
 amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv
+amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv
 amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv
 amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv
 amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv
@@ -203,7 +204,6 @@ amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv
 amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv
 amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv
 amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv
-amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv
 amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv
 amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv
 amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv
@@ -1739,6 +1739,7 @@ skr2.cc
 sky-ptcn-lsai-prod.fullscreen.nz
 slapibf.com
 slave-jscnshijietv.baron.com.cn
+sleutelstad.nl
 slink.ltd
 slither.io
 slkanfengjing.site
@@ -1765,7 +1766,6 @@ srspsn.live
 srspsn2.live
 ss.trgfd.cn
 ss2.tvrdomi.com
-sscsott.com
 ssfm.siar.us
 sszzyy.com
 st2.mediabay.tv
@@ -1965,6 +1965,7 @@ vgwtswi.xyz
 video.adminqt.cn
 video.ainunu.com
 video.detik.com
+video.epaper.pybtv.cn
 video.primexsports.com
 video01.brascast.com
 video01.logicahost.com.br
@@ -1996,7 +1997,6 @@ vip.yybjs.top
 vip.zykbf.com
 vip1.fhbf9.com
 vip1.slbfsl.com
-vip1.xinketongxun.fun
 vip1949.com
 vip2.fhbf9.com
 vip2.slbfsl.com
@@ -2015,6 +2015,7 @@ vodzong.mjunoon.tv
 voflix.com
 vqh.z4shq2v.com
 vres.a357899.cn
+vtvgolive-ott3.vtvdigital.vn
 vuecloudrb.com
 vumjtkcnc.cc
 vvip.funsline.cn
