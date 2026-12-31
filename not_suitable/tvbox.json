@@ -224,6 +224,16 @@
       "changeable": 0
     },
     {
+      "key": "fqdm",
+      "name": "番茄 • 动漫",
+      "type": 3,
+      "api": "./py/fqdm.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
       "key": "csp_XYQHiker_大地",
       "name": "大地|御",
       "type": 3,

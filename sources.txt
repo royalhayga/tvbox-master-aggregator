@@ -1,4 +1,4 @@
-# 2026-12-30 08:59:06
+# 2026-12-31 08:57:51
 
 💎可可影视┃4K
 https://gh-proxy.com/https://raw.githubusercontent.com/royalhayga/tvbox-master-aggregator/main/scripts/kkys_master.py
@@ -2046,17 +2046,26 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/WLZB.p
 💎XYDJ┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/XYDJ.py
 
+💎fqdm┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/fqdm.py
+
 💎ikanpp┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ikanpp.py
 
 💎jsdb┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/jsdb.py
 
+💎kkys┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/kkys.py
+
 💎libvio┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/libvio.py
 
 💎ts7v┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/ts7v.py
+
+💎yangguang┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/yangguang.py
 
 💎世界听书┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/世界听书.py
@@ -2123,6 +2132,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/野果
 
 💎闪雷┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/闪雷.py
+
+💎饭团影视┃[QIST]
+https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/饭团影视.py
 
 💎getsearchtxt┃[QIST]
 https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/main/py/getsearchtxt.py

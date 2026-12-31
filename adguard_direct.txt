@@ -250,7 +250,6 @@
 @@||api.huaqi.pro^
 @@||api.huosuapi.cc^
 @@||api.jiexi.la^
-@@||api.jkyai.top^
 @@||api.juliang.live^
 @@||api.ldjx.cc^
 @@||api.leduotv.com^
@@ -293,7 +292,6 @@
 @@||app.ishen520.com^
 @@||app.kzjtv.com^
 @@||app.movie^
-@@||app.moyu666666.top^
 @@||app.ncare.live^
 @@||app.okmedcos.com^
 @@||app.omofun1.top^
@@ -557,6 +555,7 @@
 @@||directes-tv-cat.3catdirectes.cat^
 @@||directes-tv-int.3catdirectes.cat^
 @@||diskgirl.com^
+@@||dist7.tvmi.mt^
 @@||distro.ottlive.co.in^
 @@||djgem.com^
 @@||djj88.sbs^
@@ -629,7 +628,6 @@
 @@||eisees.com^
 @@||ekusheyserver.com^
 @@||em1oifd0.com^
-@@||emby.feiniu.lol^
 @@||emuywhat.buzz^
 @@||en.tvpunjab.com^
 @@||enbymae.com^
@@ -695,7 +693,6 @@
 @@||film.symx.club^
 @@||fish.y456y.com^
 @@||flixflop.com^
-@@||flowus.cn^
 @@||flv.intechmedia.net^
 @@||fm.t4tv.hz.cz^
 @@||fmao.shop^
@@ -710,9 +707,7 @@
 @@||fourhoi.com^
 @@||fox.hostlagarto.com^
 @@||fqdm.cc^
-@@||fqgo.52dns.cc^
 @@||fqzy.me^
-@@||free-api.bighotwind.cc^
 @@||freejson.xyz^
 @@||freem3u.xyz^
 @@||freeok88.com^
@@ -1153,7 +1148,6 @@
 @@||lingkartv.com^
 @@||lingkartv.my.id^
 @@||lingqi.co^
-@@||lite.cn2gias.uk^
 @@||liucn.cc^
 @@||liumingye.cn^
 @@||live-evg11.tv360.bitel.com.pe^
@@ -1512,7 +1506,6 @@
 @@||panel.host-live.com^
 @@||panel2.videocontentstreaming.com^
 @@||pangujiexi.com^
-@@||pansou-latest-hv4k.onrender.com^
 @@||pansou.app^
 @@||pansou.de^
 @@||pantera1-100gb-cl-movistar.dps.live^
@@ -1621,6 +1614,7 @@
 @@||r3e2o.top^
 @@||ra2web.com^
 @@||rabbitmv.com^
+@@||ranapkz.site^
 @@||raw.bgithub.xyz^
 @@||rbotv.cn^
 @@||rdz3.xyz^
@@ -1631,7 +1625,6 @@
 @@||reflect-communitytv.cablecast.tv^
 @@||reflect-stream-bronxnet.cablecast.tv^
 @@||repl.co^
-@@||revohd.com^
 @@||rihou.cc^
 @@||rihou.vip^
 @@||rjfwa.com^
@@ -1736,7 +1729,6 @@
 @@||skr.cc^
 @@||skr.skr1.cc^
 @@||skr2.cc^
-@@||sky-ptcn-lsai-prod.fullscreen.nz^
 @@||slapibf.com^
 @@||slave-jscnshijietv.baron.com.cn^
 @@||sleutelstad.nl^
@@ -1759,7 +1751,6 @@
 @@||souavzyw.net^
 @@||souju.ai^
 @@||soupian.one^
-@@||speed.hiknz.com^
 @@||sq1005.top^
 @@||srs.iyb983.cn^
 @@||srspsn.live^
@@ -1775,6 +1766,7 @@
 @@||static.am.mediaoutcast.com^
 @@||static.tvtropes.org^
 @@||stmv5.samcast.com.br^
+@@||stmv8.samcast.com.br^
 @@||stonelodgeacademy.com^
 @@||stream-204968.castr.net^
 @@||stream-gtlc.telecentro.net.ar^
@@ -1997,6 +1989,7 @@
 @@||vip.zykbf.com^
 @@||vip1.fhbf9.com^
 @@||vip1.slbfsl.com^
+@@||vip1.xinketongxun.fun^
 @@||vip1949.com^
 @@||vip2.fhbf9.com^
 @@||vip2.slbfsl.com^
@@ -2300,7 +2293,6 @@
 @@||www.kkys02.com^
 @@||www.kmeiju.com^
 @@||www.kpkuang.one^
-@@||www.ksnnhbj.com^
 @@||www.kuaibozy.com^
 @@||www.kuaiys.com^
 @@||www.kubady2.com^
@@ -2312,7 +2304,6 @@
 @@||www.languangdy.com^
 @@||www.laowang.co^
 @@||www.ldysg.win^
-@@||www.leijing1.com^
 @@||www.lfytv.cn^
 @@||www.lggys.cn^
 @@||www.lggys.com^
@@ -2343,7 +2334,6 @@
 @@||www.miaoys.cc^
 @@||www.midianshi.com^
 @@||www.milkidc.cn^
-@@||www.milvdou.fun^
 @@||www.miniku.cc^
 @@||www.mjf2020.com^
 @@||www.mjgss.com^
@@ -2452,7 +2442,6 @@
 @@||www.tdgo.shop^
 @@||www.thegtcnetwork.com^
 @@||www.ths864.com^
-@@||www.tianyiso.com^
 @@||www.tiu6.cn^
 @@||www.tjrongze.com^
 @@||www.tonglicable.com^
@@ -2472,7 +2461,6 @@
 @@||www.wangfei.live^
 @@||www.wangfei.tv^
 @@||www.weiyuntv.com^
-@@||www.wexwp.cc^
 @@||www.wo4k.com^
 @@||www.wo4k.net^
 @@||www.wogg.live^
@@ -2492,7 +2480,6 @@
 @@||www.xkanju.com^
 @@||www.xn--74qz10cqsltibh40akss.com^
 @@||www.xn--rgv465a.top^
-@@||www.xn--wcv59z.com^
 @@||www.xsmp3.com^
 @@||www.xuniangfin.info^
 @@||www.xxtv4.com^
@@ -2525,7 +2512,6 @@
 @@||www.zhizhenpan.fun^
 @@||www.zhjlks.com^
 @@||www.zhuiju.us^
-@@||www.zhushifu.cn^
 @@||www.zitv.cc^
 @@||www.zjgydsj.com^
 @@||www.zmp4.com^
