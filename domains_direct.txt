@@ -60,8 +60,6 @@
 4k4k.live
 4kcabin.com
 4kcz.com
-4kfm.com
-4kfox.com
 4kvm.net
 4kvm.top
 4kzn.com
@@ -212,7 +210,6 @@ amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv
 amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv
 amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv
 amg01416-amg01416c4-firetv-us-4522.playouts.now.amagi.tv
-amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv
 amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv
 amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv
 amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv
@@ -292,6 +289,7 @@ app.iminna.com
 app.ishen520.com
 app.kzjtv.com
 app.movie
+app.moyu666666.top
 app.ncare.live
 app.okmedcos.com
 app.omofun1.top
@@ -349,7 +347,6 @@ bfzy2.tv
 bfzyapi.com
 bh3009.top
 bh432.sbs
-bhapp.top
 bhdm4.cc
 bi71t5.cn
 bind.315999.xyz
@@ -405,7 +402,6 @@ ccjxweesh.cc
 cd-zj.com
 cda7bae2.wurl.com
 cddys.me
-cdn-5.nxplay.com.br
 cdn-apse1-prod.tsv2.amagi.tv
 cdn-edge1.streamcomedia.com
 cdn-images.rtp.pt
@@ -542,7 +538,6 @@ ddys.io
 ddys.pro
 ddys24.com
 ddysx.cc
-dethich.pw
 dev.aftermind.xyz
 dgpengcheng.com
 dhvideo.cc
@@ -555,7 +550,6 @@ diekawang.com
 directes-tv-cat.3catdirectes.cat
 directes-tv-int.3catdirectes.cat
 diskgirl.com
-dist7.tvmi.mt
 distro.ottlive.co.in
 djgem.com
 djj88.sbs
@@ -693,8 +687,8 @@ files.zohopublic.com.cn
 film.symx.club
 fish.y456y.com
 flixflop.com
+flowus.cn
 flv.intechmedia.net
-fm.t4tv.hz.cz
 fmao.shop
 fmao.site
 fmbox.cc
@@ -709,7 +703,6 @@ fox.hostlagarto.com
 fqdm.cc
 fqzy.me
 freejson.xyz
-freem3u.xyz
 freeok88.com
 freepik.com
 fs708.com
@@ -748,7 +741,6 @@ ghfast.top
 ghfile.geekertao.top
 ghgdm.com
 ghp.ci
-ghproxy.com
 ghproxy.net
 gimytv.biz
 gimytv.co
@@ -767,7 +759,6 @@ goliveafrica.media
 gongdian.top
 goo.bkpcp.top
 goodiptv.club
-googlecdn1.alkassdigital.net
 gpa-vja.otteravision.com
 gqc.ink
 growcdnssedge.com
@@ -813,7 +804,6 @@ hcupfox.com
 hdfby.com
 hdfby.net
 hdfby.org
-hdhive.com
 hdhive.online
 hdzu.org
 hebeigoogle.com
@@ -859,7 +849,6 @@ hnsxdnyjyjcyjfkzx.org
 ho7k.com
 hoho.tv
 home.amucn.net
-hong.hgyx.vip
 hongguodj.cc
 honghuli.com
 hongjiuchang.com
@@ -1128,7 +1117,6 @@ lbapiby.com
 lebozy5.com
 lecteur.iconetv.bj
 legitpro.co.in
-leijing.xyz
 lencatelevision.com
 leuse.top
 lextertv300.com
@@ -1150,6 +1138,7 @@ lingkartv.my.id
 lingqi.co
 liucn.cc
 liumingye.cn
+live-01-01-tn.vodgc.net
 live-evg11.tv360.bitel.com.pe
 live-evg5.tv360.bitel.com.pe
 live-evg7.tv360.bitel.com.pe
@@ -1161,6 +1150,7 @@ live-hls-apps-ajm2-fa.getaj.net
 live-hls-apps-ajm24-fa.getaj.net
 live-hls-web-aja2-gcp.thehlive.com
 live-news.asharq.com
+live-radio.asharq.com
 live-stream.dvb.no
 live-stream.skynewsarabia.com
 live-us1.thaimomo.com
@@ -1338,13 +1328,13 @@ mgzyz1.com
 mi2ys.com
 miai9.cc
 miao101.com
-miaotvs.cn
 migu.188766.xyz
 mihdr.top
 mimi.yuxino.cn
 minba-abus.buzz
 mingapi.top
 miqk.cc
+mirror.ghproxy.com
 misoso.cc
 missav.app
 missav02.xyz
@@ -1413,6 +1403,7 @@ nanniang10.com
 nanniang6.com
 nanrenbense3564991.xyz
 nbajkbq.com
+nbcu-nbcchicagonews-firetv.amagi.tv
 nbzsmc.com
 ncat1.app
 ncat25.com
@@ -1652,6 +1643,7 @@ s.2tu.uk
 s.clgod.xyz
 s.haokongbu.top
 s.panhunt.com
+s.weixine.net
 s2ykfzb.cn
 s5.hopslan.com
 sabconetanw.cdn.mangomolo.com
@@ -1786,6 +1778,7 @@ stream.onecloudlive.in
 stream.ottlive.co.in
 stream.qaztv.kz
 stream.shams.tv
+stream.smashmalta.com
 stream.smotrim.ru
 stream.syritv.al
 stream.tv30bharat.com
@@ -1892,7 +1885,6 @@ tv.yy-fun.cc
 tv.yydsys.cc
 tv1288.xyz
 tv7bharat.tv
-tvbox.vip
 tvfile.jyrmt.cn
 tvmvip.com
 tvn3.chowdhury-shaheb.com
@@ -1989,7 +1981,6 @@ vip.yybjs.top
 vip.zykbf.com
 vip1.fhbf9.com
 vip1.slbfsl.com
-vip1.xinketongxun.fun
 vip1949.com
 vip2.fhbf9.com
 vip2.slbfsl.com
@@ -2033,7 +2024,6 @@ webdillo.com
 webstar.cn
 webtv.monacoinfo.com
 weishitv.xyz
-weixine.net
 weserv.nl
 wf.newscentral.ng
 wfoxdm2.cc
@@ -2061,7 +2051,6 @@ wsyzy.cc
 wsyzy.net
 wsyzy.top
 wsyzy.vip
-wu5mv.com
 wujinapi.cc
 wujinapi.com
 wujinapi.me
@@ -2070,7 +2059,6 @@ wujinzy.com
 wujinzy.net
 wuyaoy.cn
 wuzy9.com
-ww.zouming.com
 wwgz.cn
 www.020zhicheng.com
 www.03yy.co
@@ -2310,7 +2298,6 @@ www.lggys.com
 www.lgmt.cc
 www.lgyy.vip
 www.libvio.fun
-www.libvio.mov
 www.libvio.pw
 www.libvio.to
 www.livetimes.news
@@ -2327,7 +2314,6 @@ www.m4560.com
 www.macms.pro
 www.maigo.cc
 www.medibiztv.com
-www.meijumi.net
 www.meijumi.xyz
 www.meijutt.net
 www.mfsp4k.top
@@ -2478,7 +2464,6 @@ www.xilibo.com
 www.xingchenwu.com
 www.xizoursofa.com
 www.xkanju.com
-www.xn--74qz10cqsltibh40akss.com
 www.xn--rgv465a.top
 www.xsmp3.com
 www.xuniangfin.info
@@ -2503,7 +2488,6 @@ www.yoyys.com
 www.ytshengde.com
 www.yu992.com
 www.yumus.cn
-www.yunso.net
 www.yxxq25.cc
 www.yyds.one
 www.yyugg.com
@@ -2512,6 +2496,7 @@ www.zghhjt.com
 www.zhizhenpan.fun
 www.zhjlks.com
 www.zhuiju.us
+www.zhushifu.cn
 www.zitv.cc
 www.zjgydsj.com
 www.zmp4.com
@@ -2633,7 +2618,6 @@ xxyy5.cfd
 xyjc8.cfd
 xzcjz.com
 xzybb1.com
-xzyshd.com
 y23xxa23duo12.xyz
 y2s52n7.com
 yaaabc.com
@@ -2721,6 +2705,7 @@ yzfnb8.lat
 yzzy.tv
 z.b.bkpcp.top
 za.kuanjv.com
+zagros24.net
 zb.gxlbamc.com
 zbds.top
 zby.130519.xyz
