@@ -402,6 +402,7 @@
 @@||cd-zj.com^
 @@||cda7bae2.wurl.com^
 @@||cddys.me^
+@@||cdn-6.nxplay.com.br^
 @@||cdn-apse1-prod.tsv2.amagi.tv^
 @@||cdn-edge1.streamcomedia.com^
 @@||cdn-images.rtp.pt^
@@ -417,6 +418,7 @@
 @@||cdn.jdshipin.com^
 @@||cdn.live.br1.jmvstream.com^
 @@||cdn.live.easybroadcast.io^
+@@||cdn.maythamserver.com^
 @@||cdn.ottlive.co.in^
 @@||cdn.pishow.tv^
 @@||cdn.rabta.stream^
@@ -741,6 +743,7 @@
 @@||ghfile.geekertao.top^
 @@||ghgdm.com^
 @@||ghp.ci^
+@@||ghproxy.com^
 @@||ghproxy.net^
 @@||gimytv.biz^
 @@||gimytv.co^
@@ -1328,13 +1331,13 @@
 @@||mi2ys.com^
 @@||miai9.cc^
 @@||miao101.com^
+@@||miaotvs.cn^
 @@||migu.188766.xyz^
 @@||mihdr.top^
 @@||mimi.yuxino.cn^
 @@||minba-abus.buzz^
 @@||mingapi.top^
 @@||miqk.cc^
-@@||mirror.ghproxy.com^
 @@||misoso.cc^
 @@||missav.app^
 @@||missav02.xyz^
@@ -1475,6 +1478,8 @@
 @@||other.ottiptv.cc^
 @@||ott-7.sevstar.net^
 @@||ottproxy2.ist.ooo^
+@@||ouhaibo.hkfree.work^
+@@||ouhaibo.hkyun.vip^
 @@||owo1.cc^
 @@||owo2.cc^
 @@||owo3.cc^
@@ -1605,7 +1610,6 @@
 @@||r3e2o.top^
 @@||ra2web.com^
 @@||rabbitmv.com^
-@@||ranapkz.site^
 @@||raw.bgithub.xyz^
 @@||rbotv.cn^
 @@||rdz3.xyz^
@@ -1643,7 +1647,6 @@
 @@||s.clgod.xyz^
 @@||s.haokongbu.top^
 @@||s.panhunt.com^
-@@||s.weixine.net^
 @@||s2ykfzb.cn^
 @@||s5.hopslan.com^
 @@||sabconetanw.cdn.mangomolo.com^
@@ -1763,7 +1766,6 @@
 @@||stream-204968.castr.net^
 @@||stream-gtlc.telecentro.net.ar^
 @@||stream-hls.castr.net^
-@@||stream-live.lrt.lt^
 @@||stream.7info.net^
 @@||stream.agatin.hr^
 @@||stream.arcast.com.ar^
@@ -1885,6 +1887,7 @@
 @@||tv.yydsys.cc^
 @@||tv1288.xyz^
 @@||tv7bharat.tv^
+@@||tvbox.vip^
 @@||tvfile.jyrmt.cn^
 @@||tvmvip.com^
 @@||tvn3.chowdhury-shaheb.com^
@@ -1909,6 +1912,7 @@
 @@||ukuapi88.com^
 @@||umygrx3.com^
 @@||un24.tv^
+@@||unetvhn.com^
 @@||unifranz.edu.bo^
 @@||uozvr.com^
 @@||up.mediy.cn^
@@ -2024,6 +2028,7 @@
 @@||webstar.cn^
 @@||webtv.monacoinfo.com^
 @@||weishitv.xyz^
+@@||weixine.net^
 @@||weserv.nl^
 @@||wf.newscentral.ng^
 @@||wfoxdm2.cc^
